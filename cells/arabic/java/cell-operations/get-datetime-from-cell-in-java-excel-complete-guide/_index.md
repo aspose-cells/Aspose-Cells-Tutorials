@@ -74,7 +74,6 @@ url: /ar/java/cell-operations/get-datetime-from-cell-in-java-excel-complete-guid
 
 إذا كنت تفتقد المكتبة، احصل عليها من المستودع الرسمي لـ Aspose:
 
-``` 
 ```xml
 <!-- Maven -->
 <dependency>
@@ -84,54 +83,45 @@ url: /ar/java/cell-operations/get-datetime-from-cell-in-java-excel-complete-guid
     <classifier>jdk17</classifier>
 </dependency>
 ```
-```
 
 ## كيفية إنشاء مصنف والوصول إلى الورقة الأولى؟
 `Workbook` يمثل ملف Excel محمَّل في الذاكرة. `Worksheet` يمثل ورقة واحدة داخل ذلك المصنف.  
 أنشئ كائن `Workbook`، ثم احصل على أول `Worksheet`. يمنحك ذلك تحكمًا كاملًا قبل أن يلمس أي بيانات القرص. بتهيئة المصنف أولاً يمكنك ضبط الإعدادات—مثل معالجة التقويم—قبل قراءة أو كتابة أي قيم خلايا.
 
-``` 
 ```java
 // Step 1: Initialize workbook and grab the first sheet
 Workbook workbook = new Workbook();                     // creates an empty .xlsx
 Worksheet worksheet = workbook.getWorksheets().get(0); // first (and only) sheet
-```
 ```
 
 ## كيفية كتابة سلسلة تاريخ العصر الياباني في الخلية A1؟
 `Cell` هو الكائن الذي يحمل قيمة خلية Excel واحدة.  
 أدخل سلسلة العصر القديمة “Reiwa 3/04/01” في الخلية A1. هذا يحاكي قيمة أدخلها المستخدم ستقوم بتحويلها لاحقًا. كتابة السلسلة أولاً تسمح لك بعرض سير العمل الكامل من النص إلى كائن تاريخ صحيح.
 
-``` 
 ```java
 // Step 2: Write the era date string into A1
 Cell cell = worksheet.getCells().get("A1");
 cell.putValue("Reiwa 3/04/01"); // raw string, not yet a date
-```
 ```
 
 ## كيفية تفعيل تقويم العصر الياباني لتحليل التاريخ؟
 `WorkbookSettings.setUseJapaneseEraCalendar(boolean)` يبدّل ميزة تحويل العصر.  
 فعّل علم التقويم حتى يعرف Aspose.Cells كيف يترجم أسماء العصور إلى سنوات ميلادية. تفعيل هذا العلم يخبر محرك الحساب بتفسير السلاسل مثل “Reiwa” كالسنة الميلادية المقابلة، وهو أمر أساسي لتحليل تاريخ دقيق.
 
-``` 
 ```java
 // Step 3: Turn on Japanese era calendar support
 WorkbookSettings settings = workbook.getSettings();
 settings.setUseJapaneseEraCalendar(true);
-```
 ```
 
 ## كيفية إعادة حساب الصيغ حتى يتحول نص العصر إلى تاريخ ميلادي؟
 `Workbook.calculateFormula()` يجبر محرك الحساب على تقييم جميع الصيغ في المصنف.  
 قم بتشغيل محرك الحساب مرة واحدة؛ سيُدرك نمط العصر، يحوله، ويخزن النتيجة الميلادية داخليًا. بعد ذلك، `getDateTime()` يُعيد `java.util.Date` يمكنك تحويله إلى `java.time`. هذه الخطوة ضرورية لأن نص العصر يُعامل في البداية كنص عادي حتى تُقيم الصيغ.
 
-``` 
 ```java
 // Step 4: Force a recalculation to convert the era string
 workbook.calculateFormula(); // processes all cells, including A1
 System.out.println(cell.getDateTime()); // → 2021‑04‑01
-```
 ```
 
 **المخرجات المتوقعة**
@@ -146,7 +136,6 @@ System.out.println(cell.getDateTime()); // → 2021‑04‑01
 `Cell.putValue(Object)` يكتب قيمة في خلية، ويتعامل تلقائيًا مع تحويل النوع.  
 استبدل سلسلة العصر الأصلية بتاريخ ISO‑8601 نظيف مع الحفاظ على نمط الخلية. يكتشف `putValue` نوع `LocalDateTime` ويحوّله إلى تمثيل الرقم التسلسلي في Excel. ضبط تنسيق الرقم يضمن أن الخلية تعرض التاريخ بالضبط كما تتوقع عند فتحها في Excel.
 
-``` 
 ```java
 // Step 5: Overwrite A1 with a formatted date string
 java.time.LocalDateTime now = java.time.LocalDateTime.now();
@@ -156,13 +145,11 @@ Style style = cell.getStyle();
 style.setNumber(14); // built‑in "m/d/yyyy" format
 cell.setStyle(style);
 ```
-```
 
 ## مثال عملي كامل
 
 جميع الخطوات السابقة مُدمجة في فئة Java واحدة يمكنك تجميعها وتشغيلها. تُنشئ مصنفًا، تكتب سلسلة عصر، تحولها، وأخيرًا تحفظ الملف.
 
-``` 
 ```java
 import com.aspose.cells.*;
 
@@ -197,25 +184,21 @@ public class JapaneseEraDateDemo {
     }
 }
 ```
-```
 
 شغّل الفئة باستخدام `java -cp aspose-cells-23.9.jar;. JapaneseEraDateDemo` وافتح **output.xlsx**. ستظهر الخلية A1 التاريخ الميلادي المحوَّل، وستسجل وحدة التحكم القيمة “2021‑04‑01”.
 
 ## ماذا لو كانت الخلية تحتوي بالفعل على تاريخ Excel حقيقي؟
 إذا كانت الخلية تخزن تاريخ Excel أصليًا، يمكنك قراءته مباشرة دون معالجة إضافية. هذا يوفر وقتًا لأن محرك الحساب لا يحتاج إلى إعادة تفسير القيمة. فقط تحقق من نوع الخلية واسترجع التاريخ.
 
-``` 
 ```java
 if (cell.getType() == CellValueType.IS_DATE_TIME) {
     System.out.println("Already a date: " + cell.getDateTime());
 }
 ```
-```
 
 ## كيفية معالجة عمود كامل من سلاسل العصر؟
 عند وجود العديد من الخلايا التي تحتوي على سلاسل عصر، كرّر عبر النطاق المستخدم وطبق نفس منطق التحويل على كل خلية. يقلل هذا النهج الدفعي من الحمل مقارنةً بمعالجة كل خلية على حدة. تذكر تفعيل تقويم العصر الياباني قبل الحلقة وإعادة الحساب مرة واحدة بعد المعالجة.
 
-``` 
 ```java
 Range used = worksheet.getCells().getMaxDisplayRange();
 for (int row = 0; row < used.getRowCount(); row++) {
@@ -224,19 +207,15 @@ for (int row = 0; row < used.getRowCount(); row++) {
 }
 workbook.calculateFormula();
 ```
-```
 
 ## هل يمكنني إلغاء تفعيل معالجة العصر الياباني لاحقًا؟
 يمكنك إيقاف علم تحويل العصر بعد الانتهاء من معالجة الخلايا المعنية. إلغاء التفعيل يعيد سلوك التحليل الافتراضي لأي عمليات لاحقة. هذا مفيد إذا احتجت للعمل مع تواريخ قياسية لاحقًا في نفس المصنف.
 
-``` 
 ```java
 settings.setUseJapaneseEraCalendar(false);
 ```
-```
 
 تذكر إعادة حساب الصيغ مرة أخرى إذا غيرت الإعداد بعد كتابة البيانات.
-```
 
 ## نصائح احترافية وملاحظات
 
