@@ -66,10 +66,6 @@ title: Criar Pasta de Trabalho do Excel em C# – Adicionar Intervalo Nomeado e 
 url: /pt/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel em C# – Guia Completo para Adicionar Intervalos Nomeados e Definir Nomes de Tabelas
 
 Já precisou **criar uma pasta de trabalho Excel** do zero e se perguntou onde colocar um intervalo nomeado ou como dar a uma tabela seu próprio identificador? Você não está sozinho. Em muitos cenários de relatórios ou exportação de dados, você se verá lidando com intervalos, tabelas e o ocasional conflito de nomes.  
@@ -303,8 +299,3 @@ A: Absolutamente. Você pode passar uma string de fórmula em vez de um endereç
 
 **Q: O que fazer se eu precisar renomear uma tabela existente?**  
 A: Basta definir `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

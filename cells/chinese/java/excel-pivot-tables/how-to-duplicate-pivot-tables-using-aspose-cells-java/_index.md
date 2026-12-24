@@ -70,10 +70,6 @@ title: 如何使用 Aspose.Cells Java 复制数据透视表
 url: /zh/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells Java 复制数据透视表
 
 如果您需要 **如何复制数据透视表**，本指南提供了完整、可直接运行的解决方案。通过复制包含原始数据透视表的行，Aspose.Cells 会自动在新位置创建一个复制的数据透视表，保留所有数据连接和格式。
@@ -233,8 +229,3 @@ worksheet.getCells().replace("\\$A\\$1", "$A$31", new ReplaceOptions(ReplaceOpti
 - [使用 Aspose.Cells Java 复制数据透视表的分步指南](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
 - [在 Java 中跨 Excel 工作簿复制数据透视表](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [使用 Aspose.Cells for Java 在 Excel 中创建数据透视表：全面指南](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

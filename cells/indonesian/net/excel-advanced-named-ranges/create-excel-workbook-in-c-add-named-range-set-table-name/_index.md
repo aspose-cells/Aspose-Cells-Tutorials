@@ -64,10 +64,6 @@ title: Buat Workbook Excel di C# – Tambahkan Rentang Bernama & Atur Nama Tabel
 url: /id/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Workbook Excel di C# – Panduan Lengkap Menambahkan Named Ranges dan Menetapkan Nama Tabel
 
 Pernahkah Anda perlu **create Excel workbook** dari awal dan bertanya-tanya di mana menempatkan named range atau bagaimana memberi tabel identifier sendiri? Anda tidak sendirian. Dalam banyak skenario pelaporan atau ekspor data, Anda akan menemukan diri Anda mengelola ranges, tables, dan konflik penamaan sesekali.  
@@ -301,8 +297,3 @@ A: Absolutely. You can pass a formula string instead of a static address, such a
 
 **Q: What if I need to rename an existing table?**  
 A: Just set `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

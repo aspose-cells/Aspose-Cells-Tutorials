@@ -65,10 +65,6 @@ title: Создание Excel‑книги в C# – Добавление име
 url: /ru/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook в C# – Полное руководство по добавлению именованных диапазонов и установке имен таблиц
 
 Когда‑нибудь вам нужно было **create Excel workbook** с нуля и вы задавались вопросом, куда поместить именованный диапазон или как дать таблице собственный идентификатор? Вы не одиноки. Во многих сценариях отчётности или экспорта данных вы будете управлять диапазонами, таблицами и иногда сталкиваться с конфликтами имён.  
@@ -302,8 +298,3 @@ A: Абсолютно. Вы можете передать строку форм�
 
 **Q: Что если мне нужно переименовать существующую таблицу?**  
 A: Просто установите `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

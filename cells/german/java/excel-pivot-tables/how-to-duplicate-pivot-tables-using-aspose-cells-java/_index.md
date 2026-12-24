@@ -74,10 +74,6 @@ title: Wie man Pivot-Tabellen mit Aspose.Cells Java dupliziert
 url: /de/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Pivot-Tabellen mit Aspose.Cells Java dupliziert
 
 Wenn Sie **Pivot-Tabellen duplizieren** müssen in einer Excel-Arbeitsmappe, zeigt Ihnen dieser Leitfaden eine vollständige, sofort ausführbare Lösung. Durch das Kopieren von Zeilen, die das ursprüngliche Pivot enthalten, erstellt Aspose.Cells automatisch ein dupliziertes Pivot an der neuen Position und bewahrt dabei alle Datenverbindungen und Formatierungen.
@@ -235,8 +231,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to copy pivot table in Java with Aspose.Cells – step‑by‑step guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
 - [How to copy pivot tables between Excel workbooks in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Δημιουργία βιβλίου εργασίας Excel σε C# – Π
 url: /el/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook σε C# – Πλήρης Οδηγός για Προσθήκη Ονομασμένων Περιοχών και Ορισμό Ονομάτων Πινάκων
 
 Κάποτε χρειάστηκε να **δημιουργήσετε ένα Excel workbook** από το μηδέν και αναρωτηθήκατε πού να τοποθετήσετε μια ονομασμένη περιοχή ή πώς να δώσετε σε έναν πίνακα το δικό του αναγνωριστικό; Δεν είστε ο μόνος. Σε πολλές περιπτώσεις αναφορών ή εξαγωγής δεδομένων, θα βρεθείτε να διαχειρίζεστε περιοχές, πίνακες και περιστασιακές συγκρούσεις ονομάτων.  
@@ -303,8 +299,3 @@ namespace ExcelNamingDemo
 
 **Ε: Τι γίνεται αν χρειαστεί να μετονομάσω έναν υπάρχοντα πίνακα;**  
 Α: Απλώς ορίστε `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

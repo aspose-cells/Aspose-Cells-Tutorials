@@ -74,10 +74,6 @@ title: Cómo duplicar tablas dinámicas usando Aspose.Cells Java
 url: /es/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo duplicar tablas dinámicas usando Aspose.Cells Java
 
 Si necesitas **cómo duplicar tablas dinámicas** en un libro de Excel, esta guía te muestra una solución completa y lista para ejecutar. Al copiar filas que contienen la tabla dinámica original, Aspose.Cells crea automáticamente una tabla dinámica duplicada en la nueva ubicación, conservando todas las conexiones de datos y el formato.
@@ -237,8 +233,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [Cómo copiar tabla dinámica en Java con Aspose.Cells – guía paso a paso](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
 - [Cómo copiar tablas dinámicas entre libros de Excel en Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [Cómo crear tablas dinámicas en Excel usando Aspose.Cells para Java: Una guía completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Vytvořte Excel sešit v C# – Přidejte pojmenovaný rozsah a nastavte 
 url: /cs/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v C# – Kompletní průvodce přidáváním pojmenovaných oblastí a nastavením názvů tabulek
 
 Už jste někdy potřebovali **vytvořit Excel sešit** od nuly a přemýšleli, kam umístit pojmenovanou oblast nebo jak tabulce přiřadit vlastní identifikátor? Nejste v tom sami. V mnoha scénářích reportování nebo exportu dat se budete potýkat s oblastmi, tabulkami a občasnými kolizemi názvů.  
@@ -301,8 +297,3 @@ A: Rozhodně. Můžete předat řetězec vzorce místo statické adresy, napří
 
 **Q: Co když potřebuji přejmenovat existující tabulku?**  
 A: Jednoduše nastavte `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

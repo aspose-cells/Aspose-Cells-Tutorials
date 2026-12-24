@@ -74,10 +74,6 @@ title: Jak duplikovat kontingenční tabulky pomocí Aspose.Cells Java
 url: /cs/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak duplikovat kontingenční tabulky pomocí Aspose.Cells Java
 
 Pokud potřebujete **jak duplikovat kontingenční** tabulky v sešitu Excel, tento průvodce vám ukáže kompletní, připravené řešení. Kopírováním řádků, které obsahují původní kontingenční tabulku, Aspose.Cells automaticky vytvoří duplikát kontingenční tabulky na novém místě a zachová všechna datová spojení a formátování.
@@ -235,8 +231,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak kopírovat kontingenční tabulku v Javě s Aspose.Cells – krok za krokem průvodce](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
 - [Jak kopírovat kontingenční tabulky mezi sešity Excel v Javě](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java&#58; Kompletní průvodce](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

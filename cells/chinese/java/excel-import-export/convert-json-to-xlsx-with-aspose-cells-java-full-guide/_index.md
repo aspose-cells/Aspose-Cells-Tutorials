@@ -53,10 +53,6 @@ title: 使用 Aspose.Cells Java 将 JSON 转换为 XLSX – 完整指南
 url: /zh/java/excel-import-export/convert-json-to-xlsx-with-aspose-cells-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells Java 将 JSON 转换为 XLSX – 完整指南
 
 有没有想过在不编写自定义解析器的情况下 **convert JSON to XLSX**？你并不是唯一有这种想法的人。许多开发者在需要快速 **populate Excel from JSON** 时会遇到瓶颈，尤其是当源数据只是一个简单的对象数组时。好消息是？Aspose.Cells for Java 通过将 JSON 视为原生 Smart‑Marker 数据源，让这件事变得轻而易举。在本教程中，我们将逐步演示每一步——从提供 **excel json data source** 到最终 **save workbook as xlsx**——这样你就可以把生成的文件直接投入任何下游系统。
@@ -288,8 +284,3 @@ A: 将空格替换为下划线或使用自定义映射。Smart‑Markers 需要�
 我们刚刚使用 Aspose.Cells for Java 完成了一个完整的 **convert json to xlsx** 工作流。从原始 JSON 字符串出发，我们：
 
 1.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

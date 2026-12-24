@@ -62,10 +62,6 @@ title: C#에서 Excel 워크북 만들기 – 명명된 범위 추가 및 테이
 url: /ko/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 워크북 만들기 – 명명된 범위 추가 및 테이블 이름 설정에 대한 완전 가이드
 
 처음부터 **Excel 워크북 만들기**가 필요했으며 명명된 범위를 어디에 두어야 할지, 혹은 테이블에 고유 식별자를 어떻게 부여해야 할지 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고서 작성이나 데이터 내보내기 시나리오에서 범위, 테이블, 그리고 가끔 발생하는 이름 충돌을 다루게 됩니다.  
@@ -299,8 +295,3 @@ A: 물론입니다. 정적 주소 대신 수식 문자열을 전달할 수 있�
 
 **Q: 기존 테이블의 이름을 바꾸려면 어떻게 해야 하나요?**  
 A: 그냥 `table.Name = "` 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

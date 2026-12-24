@@ -60,10 +60,6 @@ title: C#でExcelブックを作成 – 名前付き範囲の追加とテーブ�
 url: /ja/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel ワークブックを作成 – 名前付き範囲の追加とテーブル名の設定完全ガイド
 
 最初から **Excel ワークブックを作成** したいとき、名前付き範囲をどこに置くか、テーブルに独自の識別子を付ける方法が分からないことはありませんか？ 同じような悩みを抱える人は多いです。レポートやデータエクスポートのシナリオでは、範囲やテーブル、時には名前の衝突を扱うことになります。
@@ -297,8 +293,3 @@ A: 完全にサポートしています。静的アドレスの代わりに数�
 
 **Q: 既存のテーブルの名前を変更したい場合は？**  
 A: `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

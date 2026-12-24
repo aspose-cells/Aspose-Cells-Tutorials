@@ -66,10 +66,6 @@ title: Crea cartella di lavoro Excel in C# – Aggiungi intervallo denominato e 
 url: /it/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una cartella di lavoro Excel in C# – Guida completa all’aggiunta di intervalli denominati e impostazione dei nomi delle tabelle
 
 Ti è mai capitato di **creare una cartella di lavoro Excel** da zero e di chiederti dove inserire un intervallo denominato o come dare a una tabella il proprio identificatore? Non sei l’unico. In molti scenari di reporting o di esportazione dati, ti troverai a gestire intervalli, tabelle e occasionali conflitti di denominazione.  
@@ -303,8 +299,3 @@ A: Assolutamente. Puoi passare una stringa di formula invece di un indirizzo sta
 
 **Q: Cosa devo fare se devo rinominare una tabella esistente?**  
 A: Basta impostare `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

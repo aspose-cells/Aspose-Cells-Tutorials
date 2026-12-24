@@ -61,10 +61,6 @@ title: Exporter une table au format CSV en C# – Guide complet de programmation
 url: /fr/net/csv-file-handling/export-table-to-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter une table au format CSV en C# – Guide de programmation complet
 
 Vous avez déjà eu besoin d'**exporter une table au format CSV** mais la sortie par défaut ne suffisait pas ? Peut‑être vouliez‑vous préfixer d'un symbole monétaire, changer les délimiteurs ou ignorer certaines colonnes. Dans ce tutoriel, nous vous montrerons exactement comment **exporter une table au format CSV** en utilisant la puissante classe `TableExportOptions` et un *cell export handler* personnalisé—sans scripts externes requis.

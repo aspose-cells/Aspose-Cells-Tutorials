@@ -60,10 +60,6 @@ title: 在 C# 中创建 Excel 工作簿 – 添加命名范围并设置表格名
 url: /zh/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 Excel 工作簿 – 添加命名范围和设置表名称的完整指南
 
 是否曾经需要从头 **create Excel workbook** 并且想知道该把命名范围放在哪里，或者如何为表分配自己的标识符？你并不是唯一的遇到这种情况的人。在许多报告或数据导出场景中，你会发现自己在处理范围、表以及偶尔的命名冲突。  
@@ -297,8 +293,3 @@ A: 当然。你可以传入公式字符串而不是静态地址，例如 `"=OFFS
 
 **Q: 如果需要重命名已有的表怎么办？**  
 A: 只需设置 `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

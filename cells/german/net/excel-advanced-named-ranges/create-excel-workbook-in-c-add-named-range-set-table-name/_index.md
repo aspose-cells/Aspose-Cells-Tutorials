@@ -66,10 +66,6 @@ title: Excel-Arbeitsmappe in C# erstellen – benannten Bereich hinzufügen & Ta
 url: /de/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe in C# erstellen – Vollständige Anleitung zum Hinzufügen benannter Bereiche und Festlegen von Tabellennamen
 
 Haben Sie jemals **eine Excel-Arbeitsmappe** von Grund auf erstellen müssen und sich gefragt, wo ein benannter Bereich platziert wird oder wie man einer Tabelle eine eigene Kennung gibt? Sie sind nicht allein. In vielen Reporting‑ oder Datenexport‑Szenarien jonglieren Sie mit Bereichen, Tabellen und gelegentlichen Namenskollisionen.  
@@ -303,8 +299,3 @@ A: Absolut. Sie können einen Formelfragment‑String anstelle einer statischen 
 
 **Q: Was, wenn ich eine bestehende Tabelle umbenennen muss?**  
 A: Setzen Sie einfach `table.Name = "` 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

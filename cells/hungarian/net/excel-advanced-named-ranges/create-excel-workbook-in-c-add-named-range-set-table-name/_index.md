@@ -66,10 +66,6 @@ title: Excel munkafüzet létrehozása C#-ban – Nevesített tartomány hozzáa
 url: /hu/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C#‑ban – Teljes útmutató a névvel ellátott tartományok hozzáadásához és a táblanevek beállításához
 
 Valaha is szükséged volt **Excel munkafüzet** létrehozására a semmiből, és azon tűnődtél, hová helyezd a névvel ellátott tartományt vagy hogyan adj egy táblának saját azonosítót? Nem vagy egyedül. Sok jelentéskészítési vagy adat‑export szituációban a tartományokkal, táblákkal és időnként előforduló névütközésekkel kell majd birkóznod.  
@@ -303,8 +299,3 @@ A: Teljes mértékben. Átadhatsz egy képlet karakterláncot a statikus cím he
 
 **Q: Mi a teendő, ha át kell nevezni egy meglévő táblát?**  
 A: Egyszerűen állítsd be a `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

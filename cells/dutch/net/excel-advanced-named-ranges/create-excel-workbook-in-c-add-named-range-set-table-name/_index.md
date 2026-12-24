@@ -64,10 +64,6 @@ title: Excel-werkboek maken in C# – Naamgegeven bereik toevoegen & tabelnaam i
 url: /nl/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel Workbook in C# – Complete gids voor het toevoegen van benoemde bereiken en het instellen van tabelnamen
 
 Heb je ooit **een Excel workbook** vanaf nul moeten maken en je afgevraagd waar je een benoemd bereik moet plaatsen of hoe je een tabel een eigen identifier geeft? Je bent niet de enige. In veel rapportage- of data‑exportscenario's kom je terecht bij het jongleren met bereiken, tabellen en af en toe een naamconflict.
@@ -301,8 +297,3 @@ A: Absoluut. Je kunt een formule‑string doorgeven in plaats van een statisch a
 
 **Q: Wat als ik een bestaande tabel moet hernoemen?**  
 A: Stel gewoon `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

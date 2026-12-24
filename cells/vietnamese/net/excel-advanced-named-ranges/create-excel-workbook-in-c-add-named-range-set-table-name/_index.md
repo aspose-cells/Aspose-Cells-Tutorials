@@ -63,10 +63,6 @@ title: Tạo Workbook Excel trong C# – Thêm phạm vi có tên & Đặt tên 
 url: /vi/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel Workbook trong C# – Hướng Dẫn Toàn Diện về Thêm Named Ranges và Đặt Tên Bảng
 
 Bạn đã bao giờ cần **create Excel workbook** từ đầu và tự hỏi nơi đặt một **named range** hoặc cách đặt một **identifier** cho bảng chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản báo cáo hoặc xuất dữ liệu, bạn sẽ phải xử lý các range, bảng và đôi khi gặp xung đột tên.  
@@ -300,8 +296,3 @@ A: Absolutely. You can pass a formula string instead of a static address, such a
 
 **Q: What if I need to rename an existing table?**  
 A: Just set `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

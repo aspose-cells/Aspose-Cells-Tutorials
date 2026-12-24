@@ -62,10 +62,6 @@ title: C# में Excel वर्कबुक बनाएं – नामि
 url: /hi/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel वर्कबुक बनाना – नेम्ड रेंज जोड़ने और टेबल नाम सेट करने के लिए पूर्ण गाइड
 
 क्या आपको कभी शून्य से **Excel वर्कबुक बनाना** पड़ी है और आप सोचते थे कि नेम्ड रेंज कहाँ रखें या टेबल को अपना पहचानकर्ता कैसे दें? आप अकेले नहीं हैं। कई रिपोर्टिंग या डेटा‑एक्सपोर्ट परिदृश्यों में, आप रेंज, टेबल और कभी‑कभी नाम टकराव को संभालते पाएँगे।  
@@ -299,8 +295,3 @@ namespace ExcelNamingDemo
 
 **प्रश्न: यदि मुझे मौजूदा टेबल का नाम बदलना हो तो क्या करें?**  
 **उत्तर:** बस सेट करें `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

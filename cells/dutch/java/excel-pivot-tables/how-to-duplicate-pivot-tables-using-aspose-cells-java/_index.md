@@ -73,10 +73,6 @@ title: Hoe draaitabellen dupliceren met Aspose.Cells Java
 url: /nl/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe draaitabellen te dupliceren met Aspose.Cells Java
 
 Als je **hoe draaitabellen te dupliceren** in een Excel-werkmap nodig hebt, laat deze gids je een complete, kant-en-klare oplossing zien. Door rijen te kopiëren die de oorspronkelijke draaitabel bevatten, maakt Aspose.Cells automatisch een duplicaat van de draaitabel op de nieuwe locatie, waarbij alle gegevensverbindingen en opmaak behouden blijven.
@@ -239,8 +235,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe draaitabel te kopiëren in Java met Aspose.Cells – stap‑voor‑stap gids](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
 - [Hoe draaitabellen te kopiëren tussen Excel‑werkmappen in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [Hoe draaitabellen te maken in Excel met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

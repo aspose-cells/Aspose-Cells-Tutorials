@@ -66,10 +66,6 @@ title: Créer un classeur Excel en C# – Ajouter une plage nommée et définir 
 url: /fr/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel en C# – Guide complet pour ajouter des plages nommées et définir les noms de tableau
 
 Vous avez déjà eu besoin de **créer un classeur Excel** à partir de zéro et vous vous êtes demandé où placer une plage nommée ou comment donner à un tableau son propre identifiant ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting ou d'exportation de données, vous vous retrouverez à jongler avec des plages, des tableaux et parfois des conflits de noms.
@@ -289,8 +285,3 @@ R : Absolument. Vous pouvez passer une chaîne de formule au lieu d’une adre
 
 **Q : Que faire si je dois renommer un tableau existant ?**  
 R : Il suffit de définir `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

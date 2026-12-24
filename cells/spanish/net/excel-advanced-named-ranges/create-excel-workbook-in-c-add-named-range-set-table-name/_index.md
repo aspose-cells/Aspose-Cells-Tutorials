@@ -66,10 +66,6 @@ title: Crear libro de Excel en C# – Añadir rango con nombre y establecer nomb
 url: /es/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel en C# – Guía completa para agregar rangos con nombre y establecer nombres de tabla
 
 ¿Alguna vez necesitaste **crear un libro de Excel** desde cero y te preguntaste dónde colocar un rango con nombre o cómo darle a una tabla su propio identificador? No eres el único. En muchos escenarios de informes o exportación de datos, te encontrarás manejando rangos, tablas y el ocasional conflicto de nombres.  
@@ -303,8 +299,3 @@ A: Absolutamente. Puedes pasar una cadena de fórmula en lugar de una dirección
 
 **Q: ¿Qué pasa si necesito renombrar una tabla existente?**  
 A: Simplemente establece `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

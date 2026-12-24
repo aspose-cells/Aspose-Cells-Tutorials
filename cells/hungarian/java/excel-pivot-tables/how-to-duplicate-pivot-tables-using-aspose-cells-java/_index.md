@@ -74,10 +74,6 @@ title: Hogyan lehet duplikálni a pivot táblákat az Aspose.Cells Java használ
 url: /hu/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan duplikáljunk pivot táblákat az Aspose.Cells Java segítségével
 
 Ha **hogyan duplikáljon pivot** táblákat szeretne egy Excel munkafüzetben, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Az eredeti pivotot tartalmazó sorok másolásával az Aspose.Cells automatikusan létrehoz egy duplikált pivotot az új helyen, megőrizve az összes adatkapcsolatot és formázást.
@@ -238,8 +234,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan másoljunk pivot táblát Java-ban az Aspose.Cells segítségével – lépésről‑lépésre útmutató](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
 - [Hogyan másoljunk pivot táblákat Excel munkafüzetek között Java-ban](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [Hogyan hozzunk létre pivot táblákat Excelben az Aspose.Cells for Java&#58; Átfogó útmutató](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

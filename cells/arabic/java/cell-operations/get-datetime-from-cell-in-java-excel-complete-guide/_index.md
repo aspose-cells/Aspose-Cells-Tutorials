@@ -45,10 +45,6 @@ title: كيفية قراءة تواريخ Excel من الخلايا في Java ب
 url: /ar/java/cell-operations/get-datetime-from-cell-in-java-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة تواريخ Excel من الخلايا في Java باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **كيفية قراءة Excel** القيم المخزنة كسلاسل زمنية يابانية، فأنت في المكان الصحيح. تحتوي العديد من المصنفات القديمة على تواريخ مثل “Reiwa 3/04/01”، واستخراج `java.time.LocalDateTime` صحيح قد يبدو ككسر شفرة. يدعم Aspose.Cells for Java تلك الصيغ الزمنية، كما يتيح لك **كتابة قيمة إلى Excel** الخلايا دون فقدان التنسيق. في هذا الدليل ستحصل على شرح كامل خطوة‑بخطوة يمكنك لصقه في أي مشروع Maven اليوم.
@@ -268,11 +264,3 @@ settings.setUseJapaneseEraCalendar(false);
 - [aspose cells performance: Retrieve Excel Cell Data with Java](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Change Excel 1904 date system with Aspose.Cells for Java](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Master Java File Handling with Aspose.Cells: Read, Write & Process Data Efficiently](/cells/java/workbook-operations/java-file-handling-aspose-cells-read-write-process/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

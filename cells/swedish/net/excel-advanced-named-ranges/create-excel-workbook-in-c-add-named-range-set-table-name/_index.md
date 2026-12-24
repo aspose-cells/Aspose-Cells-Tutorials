@@ -64,10 +64,6 @@ title: Skapa Excel-arbetsbok i C# – Lägg till namngivet område och sätt tab
 url: /sv/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok i C# – Komplett guide för att lägga till namngivna områden och sätta tabellnamn
 
 Har du någonsin behövt **create Excel workbook** från grunden och undrat var du ska placera ett namngivet område eller hur du ger en tabell sin egen identifierare? Du är inte ensam. I många rapporterings- eller data‑export‑scenarier kommer du att jonglera med områden, tabeller och ibland namnkonflikter.  
@@ -301,8 +297,3 @@ A: Absolut. Du kan skicka en formelsträng istället för en statisk adress, t.e
 
 **Q: Vad händer om jag behöver byta namn på en befintlig tabell?**  
 A: Just set `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

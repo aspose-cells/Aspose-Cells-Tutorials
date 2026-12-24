@@ -62,10 +62,6 @@ title: إنشاء مصنف إكسل في C# – إضافة نطاق مسمى و�
 url: /ar/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel في C# – دليل كامل لإضافة النطاقات المسماة وتعيين أسماء الجداول
 
 هل احتجت يوماً إلى **إنشاء مصنف Excel** من الصفر وتساءلت أين تضع نطاقًا مسمى أو كيف تعطي جدولًا معرفه الخاص؟ لست وحدك. في العديد من سيناريوهات التقارير أو تصدير البيانات، ستجد نفسك تتعامل مع النطاقات والجداول، وأحيانًا تصادم الأسماء.  
@@ -299,8 +295,3 @@ namespace ExcelNamingDemo
 
 **س: ماذا لو احتجت إلى إعادة تسمية جدول موجود؟**  
 ج: ما عليك سوى تعيين `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

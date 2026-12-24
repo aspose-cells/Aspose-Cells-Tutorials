@@ -62,10 +62,6 @@ title: Create Excel Workbook in C# – Add Named Range & Set Table Name
 url: /net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook in C# – Complete Guide to Adding Named Ranges and Setting Table Names
 
 Ever needed to **create Excel workbook** from scratch and wondered where to put a named range or how to give a table its own identifier? You're not the only one. In many reporting or data‑export scenarios, you’ll find yourself juggling ranges, tables, and the occasional naming clash.  
@@ -299,8 +295,3 @@ A: Absolutely. You can pass a formula string instead of a static address, such a
 
 **Q: What if I need to rename an existing table?**  
 A: Just set `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

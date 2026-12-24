@@ -64,10 +64,6 @@ title: Tworzenie skoroszytu Excel w C# – Dodaj nazwany zakres i ustaw nazwę t
 url: /pl/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu Excel w C# – Kompletny przewodnik po dodawaniu nazwanych zakresów i ustawianiu nazw tabel
 
 Kiedykolwiek potrzebowałeś **create Excel workbook** od podstaw i zastanawiałeś się, gdzie umieścić nazwany zakres lub jak nadać tabeli własny identyfikator? Nie jesteś jedyny. W wielu scenariuszach raportowania lub eksportu danych znajdziesz się w sytuacji, w której żonglujesz zakresami, tabelami i od czasu do czasu napotykasz konflikt nazw.  
@@ -301,8 +297,3 @@ A: Zdecydowanie tak. Możesz przekazać ciąg formuły zamiast statycznego adres
 
 **Q: Co jeśli muszę zmienić nazwę istniejącej tabeli?**  
 A: Just set `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

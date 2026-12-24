@@ -66,10 +66,6 @@ title: C# ile Excel Çalışma Kitabı Oluştur – Adlandırılmış Aralık Ek
 url: /tr/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel Çalışma Kitabı Oluşturma – Adlandırılmış Aralıklar Eklemek ve Tablo İsimlerini Ayarlamak İçin Tam Kılavuz
 
 Sıfırdan **Excel çalışma kitabı** oluşturmanız gerektiğinde ve bir adlandırılmış aralığı nereye koyacağınızı ya da bir tabloya kendi tanımlayıcısını nasıl vereceğinizi merak ettiğiniz oldu mu? Tek başınıza değilsiniz. Birçok raporlama veya veri‑dışa aktarma senaryosunda, aralıklar, tablolar ve zaman zaman ortaya çıkan adlandırma çakışmalarıyla uğraşacağınızı göreceksiniz.  
@@ -303,8 +299,3 @@ C: Kesinlikle. Statik bir adres yerine bir formül dizesi geçirebilirsiniz; ör
 
 **S: Mevcut bir tabloyu yeniden adlandırmam gerekirse ne yapmalıyım?**  
 C: Sadece `table.Name = "
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
