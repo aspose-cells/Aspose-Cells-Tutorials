@@ -85,7 +85,7 @@ Workbook workbook = new Workbook();
 1. **Ορισμός κλάσεων**
 
    Δημιουργώ `Individual` και `Wife` κλάσεις για την αναπαράσταση ένθετων αντικειμένων.
-   ```csharp
+```csharp
 Ατομική τάξη {
     δημόσια συμβολοσειρά Όνομα { get; set; }
     public int Ηλικία { get; set; }
@@ -108,7 +108,7 @@ Workbook workbook = new Workbook();
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **Προετοιμασία συλλογής**
    Αποθηκεύστε αυτά τα αντικείμενα σε μια συλλογή για να τα χρησιμοποιήσετε ως πηγή δεδομένων.
-   ```csharp
+```csharp
 Λίστα<Individual> λίστα = νέα λίστα<Individual>();
 λίστα.Προσθήκη(p1);
 λίστα.Προσθήκη(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **Δείκτες Διαδικασίας**
    Επεξεργαστείτε όλους τους καθορισμένους δείκτες στο πρότυπο ώστε να αντικατοπτρίζουν τα δεδομένα σας.
-   ```csharp
+```csharp
 σχεδιαστής.Διαδικασία(ψευδής);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

@@ -152,7 +152,7 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 
     License license = new License();
     license.setLicense("path_to_license_file");
-    ```
+```
 
 Τώρα που η βιβλιοθήκη είναι έτοιμη, ας προσαρμόσουμε το διάγραμμα.
 

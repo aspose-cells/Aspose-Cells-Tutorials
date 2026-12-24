@@ -268,6 +268,7 @@ Poniżej znajduje się kompletny plik HTML, który możesz zapisać jako `index.
   </script>
 </body>
 </html
+```
 
 
 ## Co warto nauczyć się dalej?

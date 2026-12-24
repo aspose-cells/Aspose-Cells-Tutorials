@@ -283,6 +283,7 @@ Below is the complete HTML file you can save as `gridjs-demo.html` and open dire
 
   <!-- Gridjs library -->
   <script
+```
 
 
 ## What Should You Learn Next?

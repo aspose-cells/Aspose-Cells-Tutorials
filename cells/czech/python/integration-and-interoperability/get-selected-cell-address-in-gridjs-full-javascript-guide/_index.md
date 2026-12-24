@@ -289,6 +289,7 @@ Níže je celý kód, který můžete zkopírovat do jediného HTML souboru. Ote
     GridJs.updateCell(lastSelectedCell, value)
       .then(() => {
         document.getElementById('editModal').classList
+```
 
 
 ## Co byste se měli naučit dál?

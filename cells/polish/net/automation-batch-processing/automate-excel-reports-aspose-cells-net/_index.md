@@ -85,7 +85,7 @@ Tutaj utworzysz niestandardowe klasy, aby przechowywać swoje dane i wypełniać
 1. **Zdefiniuj klasy**
 
    Tworzyć `Individual` I `Wife` klasy do reprezentowania obiektów zagnieżdżonych.
-   ```csharp
+```csharp
 klasa Indywidualna {
     publiczny ciąg Nazwa { pobierz; ustaw; }
     public int Wiek { pobierz; ustaw; }
@@ -108,7 +108,7 @@ publiczna klasa Żona {
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **Przygotuj kolekcję**
    Przechowuj te obiekty w kolekcji, aby używać jej jako źródła danych.
-   ```csharp
+```csharp
 Lista<Individual> lista = nowa lista<Individual>();
 lista.Dodaj(p1);
 lista.Dodaj(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **Znaczniki procesów**
    Przetwórz wszystkie zdefiniowane znaczniki w szablonie, aby odzwierciedlić swoje dane.
-   ```csharp
+```csharp
 projektant.Proces(fałsz);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

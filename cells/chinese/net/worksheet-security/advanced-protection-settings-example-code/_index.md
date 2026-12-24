@@ -29,7 +29,7 @@
 ## 步骤1：添加Aspose.Cells NuGet包
 要包含 Aspose.Cells 库，您可以通过 NuGet 轻松将其拉取到您的项目中。您可以通过包管理器控制台或在 NuGet 包管理器中搜索它来执行此操作。
 - 使用 NuGet 包管理器控制台： 
-  ```bash
+```bash
   Install-Package Aspose.Cells
 ```
 - Using Visual Studio: 

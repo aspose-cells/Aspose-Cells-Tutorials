@@ -29,7 +29,7 @@
 ## ขั้นตอนที่ 1: เพิ่มแพ็กเกจ Aspose.Cells NuGet
 หากต้องการรวมไลบรารี Aspose.Cells คุณสามารถดึงไลบรารีนี้เข้าสู่โปรเจ็กต์ของคุณได้อย่างง่ายดายผ่าน NuGet คุณสามารถทำได้ผ่านคอนโซล Package Manager หรือค้นหาไลบรารีนี้ใน NuGet Package Manager
 - การใช้คอนโซลตัวจัดการแพ็กเกจ NuGet: 
-  ```bash
+```bash
   Install-Package Aspose.Cells
 ```
 - Using Visual Studio: 

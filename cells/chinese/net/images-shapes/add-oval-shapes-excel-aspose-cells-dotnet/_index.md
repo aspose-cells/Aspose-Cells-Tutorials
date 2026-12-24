@@ -34,11 +34,11 @@
 - **Aspose.Cells for .NET**：一个强大的库，允许对 Excel 文件进行广泛的操作。
   - 对于安装，请使用：
     - **.NET CLI**：
-      ```bash
+```bash
 dotnet 添加包 Aspose.Cells
 ```
     - **Package Manager**:
-      ```powershell
+```powershell
 PM> NuGet\Install-Package Aspose.Cells
 ```
 - **开发环境**：确保您已设置合适的 .NET 开发环境，例如带有 .NET SDK 的 Visual Studio 或 VS Code。
@@ -58,7 +58,7 @@ Aspose.Cells 的设置非常简单。请按照以下步骤开始：
 3. **初始化**：
    安装并获得许可后，您可以在应用程序中初始化 Aspose.Cells：
    
-   ```csharp
+```csharp
 使用 Aspose.Cells；
 ```
 

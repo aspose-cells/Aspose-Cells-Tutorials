@@ -29,7 +29,7 @@
 ## الخطوة 1: إضافة حزمة Aspose.Cells NuGet
 لتضمين مكتبة Aspose.Cells، يمكنك بسهولة إدخالها إلى مشروعك عبر NuGet. يمكنك القيام بذلك من خلال وحدة تحكم إدارة الحزم أو بالبحث عنها في مدير حزم NuGet.
 - استخدام وحدة تحكم إدارة الحزم NuGet: 
-  ```bash
+```bash
   Install-Package Aspose.Cells
 ```
 - Using Visual Studio: 

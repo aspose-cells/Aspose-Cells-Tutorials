@@ -52,12 +52,12 @@ Az Aspose.Cells használatának megkezdéséhez telepítse a NuGet csomagkezelő
 
 ### Telepítési utasítások
 - **.NET parancssori felület**:
-  ```bash
+```bash
 dotnet csomag hozzáadása Aspose.Cells
 ```
 
 - **Package Manager Console**:
-  ```powershell
+```powershell
 PM> Install-Package Aspose.Cells
 ```
 

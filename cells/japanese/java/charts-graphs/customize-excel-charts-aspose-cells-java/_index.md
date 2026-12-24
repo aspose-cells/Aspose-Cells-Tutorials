@@ -147,7 +147,7 @@ Aspose.Cells の使用を開始する手順は以下の通りです。
 
     License license = new License();
     license.setLicense("path_to_license_file");
-    ```
+```
 
 ライブラリの準備が整ったら、チャートのカスタマイズに進みます。
 

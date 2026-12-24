@@ -52,12 +52,12 @@ Aspose.Cells के साथ आरंभ करने के लिए, इस
 
 ### स्थापना निर्देश
 - **.NET सीएलआई**:
-  ```bash
+```bash
 डॉटनेट पैकेज Aspose.Cells जोड़ें
 ```
 
 - **Package Manager Console**:
-  ```powershell
+```powershell
 PM> Install-Package Aspose.Cells
 ```
 

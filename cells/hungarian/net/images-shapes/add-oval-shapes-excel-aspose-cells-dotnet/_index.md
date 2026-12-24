@@ -34,11 +34,11 @@ Mielőtt elkezdenéd az oválisok hozzáadását a munkalapjaidhoz, győződj me
 - **Aspose.Cells .NET-hez**Egy hatékony könyvtár, amely lehetővé teszi az Excel fájlok széleskörű kezelését.
   - A telepítéshez használja a következők egyikét:
     - **.NET parancssori felület**:
-      ```bash
+```bash
 dotnet csomag hozzáadása Aspose.Cells
 ```
     - **Package Manager**:
-      ```powershell
+```powershell
 PM> NuGet\Install-Package Aspose.Cells
 ```
 - **Fejlesztői környezet**Győződjön meg róla, hogy rendelkezik egy megfelelő .NET fejlesztői környezettel, például a Visual Studio vagy a VS Code és a .NET SDK használatával.
@@ -58,7 +58,7 @@ Az Aspose.Cells beállítása egyszerű. A kezdéshez kövesd az alábbi lépés
 3. **Inicializálás**:
    A telepítés és a licenc megszerzése után inicializálhatja az Aspose.Cells fájlt az alkalmazásában:
    
-   ```csharp
+```csharp
 az Aspose.Cells használatával;
 ```
 

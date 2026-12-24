@@ -52,12 +52,12 @@ Untuk memulai Aspose.Cells, instal melalui NuGet Package Manager atau .NET CLI.
 
 ### Telepítési utasítások
 - **.NET parancssori felület**:
-  ```bash
+```bash
 dotnet csomag hozzáadása Aspose.Cells
 ```
 
 - **Package Manager Console**:
-  ```powershell
+```powershell
 PM> Install-Package Aspose.Cells
 ```
 

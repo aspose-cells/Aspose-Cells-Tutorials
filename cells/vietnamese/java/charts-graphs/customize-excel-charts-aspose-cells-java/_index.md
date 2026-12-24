@@ -149,7 +149,7 @@ Tải workbook, xác định biểu đồ mục tiêu, đặt một `ThemeColor`
 
     License license = new License();
     license.setLicense("path_to_license_file");
-    ```
+```
 
 Bây giờ thư viện đã sẵn sàng, hãy tùy chỉnh biểu đồ.
 

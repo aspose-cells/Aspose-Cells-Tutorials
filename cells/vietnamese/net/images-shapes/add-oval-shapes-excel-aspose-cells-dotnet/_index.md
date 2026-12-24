@@ -34,11 +34,11 @@ Trước khi bạn có thể bắt đầu thêm hình bầu dục vào bảng t�
 - **Aspose.Cells cho .NET**: Một thư viện mạnh mẽ cho phép thao tác rộng rãi trên các tệp Excel.
   - Để cài đặt, hãy sử dụng:
     - **.NETCLI**:
-      ```bash
+```bash
 dotnet thêm gói Aspose.Cells
 ```
     - **Package Manager**:
-      ```powershell
+```powershell
 PM> NuGet\Install-Package Aspose.Cells
 ```
 - **Môi trường phát triển**: Đảm bảo bạn đã thiết lập môi trường phát triển .NET phù hợp, chẳng hạn như Visual Studio hoặc VS Code với .NET SDK.
@@ -58,7 +58,7 @@ Thiết lập Aspose.Cells rất đơn giản. Thực hiện theo các bước s
 3. **Khởi tạo**:
    Sau khi cài đặt và cấp phép, bạn có thể khởi tạo Aspose.Cells trong ứng dụng của mình:
    
-   ```csharp
+```csharp
 sử dụng Aspose.Cells;
 ```
 

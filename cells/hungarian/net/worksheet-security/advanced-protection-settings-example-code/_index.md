@@ -29,7 +29,7 @@ Először is: be kell állítanunk a projektünket a szükséges csomagok import
 ## 1. lépés: Adja hozzá az Aspose.Cells NuGet csomagot
 Az Aspose.Cells könyvtár beillesztéséhez egyszerűen behúzhatod azt a projektedbe a NuGet segítségével. Ezt megteheted a Package Manager Console-on keresztül, vagy a NuGet Package Managerben keresve.
 - A NuGet csomagkezelő konzol használata: 
-  ```bash
+```bash
   Install-Package Aspose.Cells
 ```
 - Using Visual Studio: 

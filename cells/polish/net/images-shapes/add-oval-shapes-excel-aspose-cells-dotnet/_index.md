@@ -34,11 +34,11 @@ Zanim zaczniesz dodawać owale do arkuszy roboczych, upewnij się, że masz nast
 - **Aspose.Cells dla .NET**:Potężna biblioteka umożliwiająca szeroką manipulację plikami Excel.
   - Do instalacji użyj:
     - **Interfejs wiersza poleceń .NET**:
-      ```bash
+```bash
 dotnet dodaj pakiet Aspose.Cells
 ```
     - **Package Manager**:
-      ```powershell
+```powershell
 PM> NuGet\Install-Package Aspose.Cells
 ```
 - **Środowisko programistyczne**: Upewnij się, że masz skonfigurowane odpowiednie środowisko programistyczne .NET, takie jak Visual Studio lub VS Code z pakietem .NET SDK.
@@ -58,7 +58,7 @@ Konfiguracja Aspose.Cells jest prosta. Aby rozpocząć, wykonaj następujące kr
 3. **Inicjalizacja**:
    Po zainstalowaniu i uzyskaniu licencji możesz zainicjować Aspose.Cells w swojej aplikacji:
    
-   ```csharp
+```csharp
 używając Aspose.Cells;
 ```
 

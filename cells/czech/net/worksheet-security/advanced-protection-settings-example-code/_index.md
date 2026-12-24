@@ -29,7 +29,7 @@ Nejdříve to nejdůležitější: musíme nastavit náš projekt importem potř
 ## Krok 1: Přidání balíčku NuGet Aspose.Cells
 Chcete-li zahrnout knihovnu Aspose.Cells, můžete ji snadno načíst do svého projektu pomocí NuGetu. Můžete to provést prostřednictvím konzole Správce balíčků nebo jejím vyhledáním ve Správci balíčků NuGet.
 - Použití konzole Správce balíčků NuGet: 
-  ```bash
+```bash
   Install-Package Aspose.Cells
 ```
 - Using Visual Studio: 

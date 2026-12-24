@@ -52,12 +52,12 @@
 
 ### Οδηγίες εγκατάστασης
 - **.NET CLI**:
-  ```bash
+```bash
 dotnet προσθήκη πακέτου Aspose.Cells
 ```
 
 - **Package Manager Console**:
-  ```powershell
+```powershell
 PM> Install-Package Aspose.Cells
 ```
 

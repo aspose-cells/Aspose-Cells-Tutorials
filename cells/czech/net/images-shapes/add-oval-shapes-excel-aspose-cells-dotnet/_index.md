@@ -34,11 +34,11 @@ Než začnete do pracovních listů přidávat ovály, ujistěte se, že máte n
 - **Aspose.Cells pro .NET**Výkonná knihovna, která umožňuje rozsáhlou manipulaci s excelovými soubory.
   - Pro instalaci použijte buď:
     - **Rozhraní příkazového řádku .NET**:
-      ```bash
+```bash
 dotnet přidat balíček Aspose.Cells
 ```
     - **Package Manager**:
-      ```powershell
+```powershell
 PM> NuGet\Install-Package Aspose.Cells
 ```
 - **Vývojové prostředí**Ujistěte se, že máte nastavené vhodné vývojové prostředí pro .NET, například Visual Studio nebo VS Code s .NET SDK.
@@ -58,7 +58,7 @@ Nastavení Aspose.Cells je jednoduché. Chcete-li začít, postupujte podle těc
 3. **Inicializace**:
    Po instalaci a licencování můžete inicializovat Aspose.Cells ve vaší aplikaci:
    
-   ```csharp
+```csharp
 použití Aspose.Cells;
 ```
 

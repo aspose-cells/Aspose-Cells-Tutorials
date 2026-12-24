@@ -239,6 +239,7 @@ namespace ExcelSmartMarkerDemo
     {
         public string Name { get; set; }
         public string Department { get; set
+```
 
 
 ## Que devez‑vous apprendre ensuite ?

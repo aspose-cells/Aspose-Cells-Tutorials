@@ -28,7 +28,7 @@
 
 开始之前请确保您已具备以下条件：
 - **Aspose.Cells for .NET**：通过 NuGet 或 .NET CLI 安装。
-  ```bash
+```bash
 dotnet 添加包 Aspose.Cells
 ```
   

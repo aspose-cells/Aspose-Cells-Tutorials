@@ -112,8 +112,6 @@ Chargez un classeur, définissez la formule `CONCATENATE`, puis évaluez le rés
 `Cell` représente une cellule individuelle dans une feuille de calcul.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -129,13 +127,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Étape 2 : définir la formule CONCATENATE
 La méthode `Cell.setFormula` stocke la chaîne de formule Excel dans la cellule.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -151,13 +146,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Étape 3 : calculer et lire le résultat
 `Workbook.calculateFormula()` évalue toutes les formules du classeur, après quoi vous pouvez lire la valeur concaténée.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -169,15 +161,12 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 Après ces étapes, la cellule **C1** contiendra le texte combiné, par exemple « Hello, World! ».
 
 ## Comment extraire du texte avec les fonctions LEFT et RIGHT ?
 Les fonctions `LEFT` et `RIGHT` renvoient un nombre spécifié de caractères depuis le début ou la fin d'une chaîne. La réponse directe : définissez `=LEFT(A2,5)` ou `=RIGHT(B2,4)` dans la cellule cible et appelez `calculateFormula()` ; Aspose.Cells évalue la formule et écrit le texte extrait dans la feuille de calcul.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -193,15 +182,12 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 La cellule **B2** affichera désormais « Excel », et la cellule **C2** affichera « Rocks! ».
 
 ## Comment compter les caractères avec la fonction LEN ?
 `LEN` renvoie la longueur d'une chaîne de texte. La réponse directe : assignez `=LEN(A3)` à une cellule, calculez le classeur et lisez le résultat numérique ; Aspose.Cells renvoie le nombre de caractères sous forme de valeur double. Cela est utile pour valider la longueur des entrées ou nettoyer les données avant l'exportation.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -217,7 +203,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 La cellule **B3** contiendra **5**, car « Excel » comporte cinq caractères.
 
@@ -225,11 +210,8 @@ La cellule **B3** contiendra **5**, car « Excel » comporte cinq caractère
 `UPPER` convertit le texte en majuscules, tandis que `LOWER` le convertit en minuscules. La réponse directe : utilisez `=UPPER(A4)` ou `=LOWER(B4)` dans les cellules souhaitées, calculez, et le texte transformé apparaît immédiatement. Cela aide à standardiser les données pour des comparaisons insensibles à la casse.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 La cellule **B4** devient « JAVA PROGRAMMING », et la cellule **C4** devient « java programming ».
@@ -238,11 +220,8 @@ La cellule **B4** devient « JAVA PROGRAMMING », et la cellule **C4** devie
 `FIND` renvoie la position d'une sous‑chaîne, et `REPLACE` substitue une partie d'une chaîne. La réponse directe : définissez `=FIND("for", A5)` et `=REPLACE(A5,1,3,"Search")`, puis calculez ; la première cellule montre l'indice de départ, la seconde montre la chaîne modifiée.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 La cellule **B5** contiendra **9**, et la cellule **C5** contiendra « Search with me ».

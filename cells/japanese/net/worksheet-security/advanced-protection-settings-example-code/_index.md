@@ -29,7 +29,7 @@ Excelシートの管理、特に共同作業環境においては、誰が何を
 ## ステップ1: Aspose.Cells NuGetパッケージを追加する
 Aspose.Cellsライブラリをプロジェクトに組み込むには、NuGet経由で簡単にプルできます。パッケージマネージャーコンソールを使用するか、NuGetパッケージマネージャーで検索することで実行できます。
 - NuGet パッケージ マネージャー コンソールの使用: 
-  ```bash
+```bash
   Install-Package Aspose.Cells
 ```
 - Using Visual Studio: 

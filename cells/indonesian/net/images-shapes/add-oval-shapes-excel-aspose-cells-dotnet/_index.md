@@ -34,11 +34,11 @@ Sebelum Anda dapat mulai menambahkan oval ke lembar kerja Anda, pastikan Anda me
 - **Aspose.Cells .NET-hez**: Pustaka hebat yang memungkinkan manipulasi file Excel secara ekstensif.
   - Untuk instalasi, gunakan salah satu dari berikut ini:
     - **.NET parancssori felület**:
-      ```bash
+```bash
 dotnet csomag hozzáadása Aspose.Cells
 ```
     - **Package Manager**:
-      ```powershell
+```powershell
 PM> NuGet\Install-Package Aspose.Cells
 ```
 - **Fejlesztői környezet**Pastikan Anda telah menyiapkan lingkungan pengembangan .NET yang sesuai, seperti Visual Studio atau VS Code dengan .NET SDK.
@@ -58,7 +58,7 @@ Menyiapkan Aspose.Cells mudah. Ikuti langkah-langkah berikut untuk memulai:
 3. **Inicializálás**:
    Setelah terinstal dan dilisensikan, Anda dapat menginisialisasi Aspose.Cells di aplikasi Anda:
    
-   ```csharp
+```csharp
 menggunakan Aspose.Cells;
 ```
 

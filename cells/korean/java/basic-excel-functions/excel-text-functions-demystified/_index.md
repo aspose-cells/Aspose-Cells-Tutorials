@@ -107,8 +107,6 @@ Aspose.Cells는 **50개 이상의 내장 텍스트 함수**를 지원하며 Micr
 `Cell`은 워크시트의 개별 셀을 나타냅니다.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -124,13 +122,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### 단계 2: CONCATENATE 수식 설정
 `Cell.setFormula` 메서드는 Excel 수식 문자열을 셀에 저장합니다.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -146,13 +141,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### 단계 3: 결과 계산 및 읽기
 `Workbook.calculateFormula()`는 워크북의 모든 수식을 평가하며, 이후에 연결된 값을 읽을 수 있습니다.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -164,15 +156,12 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 이 단계들을 수행하면 셀 **C1**에 결합된 텍스트가 들어가며, 예를 들어 “Hello, World!”가 됩니다.
 
 ## LEFT 및 RIGHT 함수를 사용하여 텍스트 추출하는 방법
 `LEFT`와 `RIGHT` 함수는 문자열의 시작 또는 끝에서 지정된 문자 수를 반환합니다. 직접적인 답변: 대상 셀에 `=LEFT(A2,5)` 또는 `=RIGHT(B2,4)`를 설정하고 `calculateFormula()`를 호출하면 Aspose.Cells가 수식을 평가하고 추출된 텍스트를 워크시트에 기록합니다.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -188,15 +177,12 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 셀 **B2**는 이제 “Excel”을, 셀 **C2**는 “Rocks!”를 표시합니다.
 
 ## LEN 함수를 사용하여 문자 수 세는 방법
 `LEN`은 텍스트 문자열의 길이를 반환합니다. 직접적인 답변: 셀에 `=LEN(A3)`를 할당하고 워크북을 계산한 뒤 숫자 결과를 읽습니다; Aspose.Cells는 문자 수를 double 값으로 반환합니다. 이는 입력 길이를 검증하거나 내보내기 전에 데이터를 정리할 때 유용합니다.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -212,7 +198,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 셀 **B3**에는 **5**가 들어갑니다. “Excel”은 다섯 글자이기 때문입니다.
 
@@ -220,11 +205,8 @@ workbook.calculateFormula();
 `UPPER`는 텍스트를 대문자로 변환하고, `LOWER`는 소문자로 변환합니다. 직접적인 답변: 원하는 셀에 `=UPPER(A4)` 또는 `=LOWER(B4)`를 사용하고 계산하면 변환된 텍스트가 즉시 나타납니다. 이는 대소문자를 구분하지 않는 비교를 위해 데이터를 표준화하는 데 도움이 됩니다.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 셀 **B4**는 “JAVA PROGRAMMING”이 되고, 셀 **C4**는 “java programming”이 됩니다.
@@ -233,11 +215,8 @@ cell.setFormula("=CONCATENATE(A1, B1)");
 `FIND`는 부분 문자열의 위치를 반환하고, `REPLACE`는 문자열의 일부를 대체합니다. 직접적인 답변: `=FIND("for", A5)`와 `=REPLACE(A5,1,3,"Search")`를 설정한 뒤 계산하면 첫 번째 셀은 시작 인덱스를, 두 번째 셀은 수정된 문자열을 표시합니다.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 셀 **B5**에는 **9**가 들어가고, 셀 **C5**에는 “Search with me”가 들어갑니다.

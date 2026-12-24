@@ -52,12 +52,12 @@ Aspose.Cells'i kullanmaya başlamak için NuGet Paket Yöneticisi veya .NET CLI 
 
 ### Kurulum Talimatları
 - **.NET Komut Satırı Arayüzü**:
-  ```bash
+```bash
 dotnet Aspose.Cells paketini ekle
 ```
 
 - **Package Manager Console**:
-  ```powershell
+```powershell
 PM> Install-Package Aspose.Cells
 ```
 

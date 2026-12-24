@@ -112,8 +112,6 @@ Aspose.Cells **50+ बिल्ट‑इन टेक्स्ट फ़ंक�
 `Cell` वर्कशीट में एक व्यक्तिगत सेल का प्रतिनिधित्व करता है।  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -129,13 +127,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### चरण 2: CONCATENATE फ़ॉर्मूला सेट करें
 `Cell.setFormula` मेथड सेल में Excel फ़ॉर्मूला स्ट्रिंग को संग्रहीत करता है।  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -151,13 +146,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### चरण 3: परिणाम की गणना करें और पढ़ें
 `Workbook.calculateFormula()` वर्कबुक में सभी फ़ॉर्मूलों का मूल्यांकन करता है, जिसके बाद आप संयोजित मान पढ़ सकते हैं।  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -169,15 +161,12 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 इन चरणों के बाद, सेल **C1** में संयुक्त टेक्स्ट होगा, उदाहरण के लिए “Hello, World!”.
 
 ## LEFT और RIGHT फ़ंक्शन्स के साथ टेक्स्ट कैसे निकालें?
 `LEFT` और `RIGHT` फ़ंक्शन्स स्ट्रिंग की शुरुआत या अंत से निर्दिष्ट संख्या में अक्षर लौटाते हैं। सीधा उत्तर: लक्ष्य सेल में `=LEFT(A2,5)` या `=RIGHT(B2,4)` सेट करें और `calculateFormula()` कॉल करें; Aspose.Cells फ़ॉर्मूला का मूल्यांकन करता है और निकाला गया टेक्स्ट वर्कशीट में वापस लिखता है।
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -193,15 +182,12 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 सेल **B2** अब “Excel” दिखाएगा, और **C2** “Rocks!” दिखाएगा।
 
 ## LEN फ़ंक्शन के साथ अक्षरों की गिनती कैसे करें?
 `LEN` टेक्स्ट स्ट्रिंग की लंबाई लौटाता है। सीधा उत्तर: किसी सेल को `=LEN(A3)` असाइन करें, वर्कबुक की गणना करें, और संख्यात्मक परिणाम पढ़ें; Aspose.Cells अक्षर गिनती को डबल वैल्यू के रूप में लौटाता है। यह इनपुट लंबाई की वैधता जांचने या एक्सपोर्ट से पहले डेटा ट्रिम करने में उपयोगी है।
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -217,7 +203,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 सेल **B3** में **5** होगा, क्योंकि “Excel” में पाँच अक्षर हैं।
 
@@ -225,11 +210,8 @@ workbook.calculateFormula();
 `UPPER` टेक्स्ट को अपरकेस में बदलता है, जबकि `LOWER` लोअरकेस में। सीधा उत्तर: इच्छित सेल में `=UPPER(A4)` या `=LOWER(B4)` उपयोग करें, गणना करें, और परिवर्तित टेक्स्ट तुरंत दिखाई देगा। यह केस‑इंसेंसिटिव तुलना के लिए डेटा को मानकीकृत करने में मदद करता है।
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 सेल **B4** “JAVA PROGRAMMING” बन जाएगा, और **C4** “java programming” बन जाएगा।
@@ -238,11 +220,8 @@ cell.setFormula("=CONCATENATE(A1, B1)");
 `FIND` उपस्ट्रिंग की स्थिति लौटाता है, और `REPLACE` स्ट्रिंग के भाग को बदलता है। सीधा उत्तर: `=FIND(\"for\", A5)` और `=REPLACE(A5,1,3,\"Search\")` सेट करें, फिर गणना करें; पहला सेल प्रारंभिक इंडेक्स दिखाता है, दूसरा संशोधित स्ट्रिंग दिखाता है।
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 सेल **B5** में **9** होगा, और **C5** में “Search with me” होगा।

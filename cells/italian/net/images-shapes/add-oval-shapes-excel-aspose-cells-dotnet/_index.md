@@ -34,11 +34,11 @@ Prima di iniziare ad aggiungere ovali ai tuoi fogli di lavoro, assicurati di ave
 - **Aspose.Cells per .NET**: Una potente libreria che consente un'ampia manipolazione dei file Excel.
   - Per l'installazione, utilizzare:
     - **Interfaccia a riga di comando .NET**:
-      ```bash
+```bash
 dotnet aggiunge il pacchetto Aspose.Cells
 ```
     - **Package Manager**:
-      ```powershell
+```powershell
 PM> NuGet\Install-Package Aspose.Cells
 ```
 - **Ambiente di sviluppo**: assicurati di aver configurato un ambiente di sviluppo .NET adatto, come Visual Studio o VS Code con .NET SDK.
@@ -58,7 +58,7 @@ Configurare Aspose.Cells è semplice. Segui questi passaggi per iniziare:
 3. **Inizializzazione**:
    Una volta installato e ottenuto il diritto di licenza, puoi inizializzare Aspose.Cells nella tua applicazione:
    
-   ```csharp
+```csharp
 utilizzando Aspose.Cells;
 ```
 

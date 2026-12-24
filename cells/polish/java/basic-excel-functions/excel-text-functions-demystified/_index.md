@@ -110,8 +110,6 @@ Załaduj skoroszyt, ustaw formułę `CONCATENATE` i oblicz wynik. Bezpośrednia 
 `Cell` reprezentuje pojedynczą komórkę w arkuszu.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -127,13 +125,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Krok 2: ustaw formułę CONCATENATE
 Metoda `Cell.setFormula` zapisuje ciąg formuły Excel w komórce.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -149,13 +144,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Krok 3: oblicz i odczytaj wynik
 `Workbook.calculateFormula()` ocenia wszystkie formuły w skoroszycie, po czym możesz odczytać połączoną wartość.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -167,15 +159,12 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 Po wykonaniu tych kroków komórka **C1** będzie zawierała połączony tekst, na przykład „Hello, World!”.
 
 ## Jak wyodrębnić tekst przy użyciu funkcji LEFT i RIGHT?
 Funkcje `LEFT` i `RIGHT` zwracają określoną liczbę znaków od początku lub końca ciągu. Bezpośrednia odpowiedź: ustaw `=LEFT(A2,5)` lub `=RIGHT(B2,4)` w docelowej komórce i wywołaj `calculateFormula()`; Aspose.Cells ocenia formułę i zapisuje wyodrębniony tekst z powrotem w arkuszu.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -191,15 +180,12 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 Komórka **B2** będzie teraz wyświetlać „Excel”, a **C2** będzie wyświetlać „Rocks!”.
 
 ## Jak policzyć znaki przy użyciu funkcji LEN?
 `LEN` zwraca długość ciągu tekstowego. Bezpośrednia odpowiedź: przypisz `=LEN(A3)` do komórki, oblicz skoroszyt i odczytaj wynik liczbowy; Aspose.Cells zwraca liczbę znaków jako wartość typu double. Jest to przydatne do walidacji długości danych wejściowych lub przycinania danych przed eksportem.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -215,7 +201,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 Komórka **B3** będzie zawierała **5**, ponieważ „Excel” ma pięć znaków.
 
@@ -223,11 +208,8 @@ Komórka **B3** będzie zawierała **5**, ponieważ „Excel” ma pięć znakó
 `UPPER` konwertuje tekst na wielkie litery, natomiast `LOWER` konwertuje go na małe litery. Bezpośrednia odpowiedź: użyj `=UPPER(A4)` lub `=LOWER(B4)` w wybranych komórkach, oblicz, a przekształcony tekst pojawi się natychmiast. Pomaga to ustandaryzować dane pod kątem porównań nieczułych na wielkość liter.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 Komórka **B4** staje się „JAVA PROGRAMMING”, a **C4** staje się „java programming”.
@@ -236,11 +218,8 @@ Komórka **B4** staje się „JAVA PROGRAMMING”, a **C4** staje się „java p
 `FIND` zwraca pozycję podciągu, a `REPLACE` zastępuje część ciągu. Bezpośrednia odpowiedź: ustaw `=FIND("for", A5)` i `=REPLACE(A5,1,3,"Search")`, a następnie oblicz; pierwsza komórka pokazuje indeks początkowy, druga wyświetla zmodyfikowany ciąg.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 Komórka **B5** będzie zawierała **9**, a **C5** będzie zawierała „Search with me”.

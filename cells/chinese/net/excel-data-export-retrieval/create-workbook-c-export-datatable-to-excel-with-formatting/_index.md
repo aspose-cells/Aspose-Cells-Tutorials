@@ -277,6 +277,7 @@ class ExcelExporter
 
         // Optional polish
         worksheet.AutoFitColumns();
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

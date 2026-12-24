@@ -34,11 +34,11 @@ Voordat u ovalen aan uw werkbladen kunt toevoegen, moet u ervoor zorgen dat u ov
 - **Aspose.Cells voor .NET**: Een krachtige bibliotheek waarmee u Excel-bestanden uitgebreid kunt bewerken.
   - Gebruik voor de installatie een van de volgende opties:
     - **.NET CLI**:
-      ```bash
+```bash
 dotnet voeg pakket Aspose.Cells toe
 ```
     - **Package Manager**:
-      ```powershell
+```powershell
 PM> NuGet\Install-Package Aspose.Cells
 ```
 - **Ontwikkelomgeving**: Zorg ervoor dat u een geschikte .NET-ontwikkelomgeving hebt ingesteld, zoals Visual Studio of VS Code met de .NET SDK.
@@ -58,7 +58,7 @@ Het instellen van Aspose.Cells is eenvoudig. Volg deze stappen om aan de slag te
 3. **Initialisatie**:
    Nadat u Aspose.Cells hebt geïnstalleerd en een licentie hebt, kunt u het in uw toepassing initialiseren:
    
-   ```csharp
+```csharp
 met behulp van Aspose.Cells;
 ```
 

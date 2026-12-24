@@ -147,7 +147,7 @@ Aspose.Cells 為商業產品，但您可先使用免費試用版：
 
     License license = new License();
     license.setLicense("path_to_license_file");
-    ```
+```
 
 現在函式庫已就緒，讓我們自訂圖表。
 

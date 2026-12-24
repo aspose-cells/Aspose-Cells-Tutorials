@@ -52,11 +52,11 @@ PM> Install-Package Aspose.Cells
 
 أضف Aspose.Cells إلى مشروعك عبر NuGet باستخدام الأوامر التالية:
 - **استخدام .NET CLI:**
-  ```bash
+```bash
 إضافة حزمة Dotnet Aspose.Cells
 ```
 - **Using Package Manager Console in Visual Studio:**
-  ```plaintext
+```plaintext
 PM> Install-Package Aspose.Cells
 ```
 

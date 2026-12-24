@@ -270,6 +270,7 @@ Berikut adalah file HTML lengkap yang dapat Anda simpan sebagai `index.html`. Bu
   </script>
 </body>
 </html
+```
 
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?

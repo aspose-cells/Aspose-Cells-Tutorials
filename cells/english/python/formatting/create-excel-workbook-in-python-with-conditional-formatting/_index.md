@@ -232,6 +232,7 @@ If you want to confirm the formatting without opening Excel, you can inspect the
 loaded_wb = Workbook(output_path)
 loaded_ws = loaded_wb.worksheets[0]
 styled_cell = loaded_ws.cells.get
+```
 
 
 ## What Should You Learn Next?

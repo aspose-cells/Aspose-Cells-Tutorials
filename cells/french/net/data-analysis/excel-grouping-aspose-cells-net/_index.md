@@ -28,7 +28,7 @@ Optimisez l'organisation de vos données Excel avec .NET en maîtrisant le regro
 
 Assurez-vous d’avoir les éléments suivants avant de commencer :
 - **Aspose.Cells pour .NET**: Installez-le via NuGet ou .NET CLI.
-  ```bash
+```bash
 dotnet ajoute le package Aspose.Cells
 ```
   

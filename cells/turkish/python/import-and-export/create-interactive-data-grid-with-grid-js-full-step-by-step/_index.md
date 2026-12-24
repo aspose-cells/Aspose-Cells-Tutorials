@@ -271,6 +271,7 @@ Aşağıda `index.html` olarak kaydedebileceğiniz tam HTML dosyası yer alıyor
   </script>
 </body>
 </html
+```
 
 
 ## Sonra Ne Öğrenmelisiniz?

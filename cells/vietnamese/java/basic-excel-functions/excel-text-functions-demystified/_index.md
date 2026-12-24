@@ -109,8 +109,6 @@ Tải một workbook, đặt công thức `CONCATENATE`, và tính toán kết q
 `Cell` đại diện cho một ô riêng lẻ trong worksheet.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -126,13 +124,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Bước 2: đặt công thức CONCATENATE
 Phương thức `Cell.setFormula` lưu chuỗi công thức Excel vào ô.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -148,13 +143,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Bước 3: tính toán và đọc kết quả
 `Workbook.calculateFormula()` tính toán tất cả các công thức trong workbook, sau đó bạn có thể đọc giá trị đã nối.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -166,15 +158,12 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 Sau các bước này, ô **C1** sẽ chứa văn bản đã kết hợp, ví dụ “Hello, World!”.
 
 ## Cách trích xuất văn bản bằng các hàm LEFT và RIGHT?
 Các hàm `LEFT` và `RIGHT` trả về một số ký tự xác định từ đầu hoặc cuối của một chuỗi. Câu trả lời ngắn gọn: đặt `=LEFT(A2,5)` hoặc `=RIGHT(B2,4)` vào ô mục tiêu và gọi `calculateFormula()`; Aspose.Cells tính toán công thức và ghi lại văn bản đã trích xuất trở lại worksheet.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -190,15 +179,12 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 Ô **B2** bây giờ sẽ hiển thị “Excel”, và **C2** sẽ hiển thị “Rocks!”.
 
 ## Cách đếm ký tự bằng hàm LEN?
 `LEN` trả về độ dài của một chuỗi văn bản. Câu trả lời ngắn gọn: gán `=LEN(A3)` cho một ô, tính toán workbook, và đọc kết quả số; Aspose.Cells trả về số ký tự dưới dạng giá trị double. Điều này hữu ích cho việc xác thực độ dài đầu vào hoặc cắt dữ liệu trước khi xuất.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -214,7 +200,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 Ô **B3** sẽ chứa **5**, vì “Excel” có năm ký tự.
 
@@ -222,11 +207,8 @@ workbook.calculateFormula();
 `UPPER` chuyển văn bản thành chữ hoa, trong khi `LOWER` chuyển thành chữ thường. Câu trả lời ngắn gọn: sử dụng `=UPPER(A4)` hoặc `=LOWER(B4)` trong các ô mong muốn, tính toán, và văn bản đã chuyển đổi sẽ xuất hiện ngay lập tức. Điều này giúp chuẩn hoá dữ liệu cho các so sánh không phân biệt chữ hoa/chữ thường.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 Ô **B4** trở thành “JAVA PROGRAMMING”, và **C4** trở thành “java programming”.
@@ -235,11 +217,8 @@ cell.setFormula("=CONCATENATE(A1, B1)");
 `FIND` trả về vị trí của một chuỗi con, và `REPLACE` thay thế một phần của chuỗi. Câu trả lời ngắn gọn: đặt `=FIND("for", A5)` và `=REPLACE(A5,1,3,"Search")`, sau đó tính toán; ô đầu tiên hiển thị chỉ số bắt đầu, ô thứ hai hiển thị chuỗi đã được sửa đổi.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 Ô **B5** sẽ chứa **9**, và **C5** sẽ chứa “Search with me”.

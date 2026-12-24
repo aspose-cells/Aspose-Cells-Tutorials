@@ -284,6 +284,7 @@ class ExcelExporter
 
         // Tinh chỉnh tùy chọn
         worksheet.AutoFitColumns();
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -52,12 +52,12 @@ Chcete-li začít s Aspose.Cells, nainstalujte si jej pomocí Správce balíčk�
 
 ### Pokyny k instalaci
 - **Rozhraní příkazového řádku .NET**:
-  ```bash
+```bash
 dotnet přidat balíček Aspose.Cells
 ```
 
 - **Package Manager Console**:
-  ```powershell
+```powershell
 PM> Install-Package Aspose.Cells
 ```
 

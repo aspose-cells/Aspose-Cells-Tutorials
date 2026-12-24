@@ -111,8 +111,6 @@ Laden Sie eine Arbeitsmappe, setzen Sie die `CONCATENATE`‑Formel und werten Si
 `Cell` repräsentiert eine einzelne Zelle in einem Arbeitsblatt.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -128,13 +126,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Schritt 2: CONCATENATE‑Formel festlegen
 Die Methode `Cell.setFormula` speichert die Excel‑Formelzeichenkette in der Zelle.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -150,13 +145,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Schritt 3: Ergebnis berechnen und lesen
 `Workbook.calculateFormula()` wertet alle Formeln in der Arbeitsmappe aus, danach können Sie den verketteten Wert auslesen.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -168,7 +160,6 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 Nach diesen Schritten enthält Zelle **C1** den kombinierten Text, zum Beispiel „Hello, World!“.
 
@@ -176,8 +167,6 @@ Nach diesen Schritten enthält Zelle **C1** den kombinierten Text, zum Beispiel 
 
 Die Funktionen `LEFT` und `RIGHT` geben eine angegebene Anzahl von Zeichen vom Anfang bzw. Ende einer Zeichenkette zurück. Die direkte Antwort: Setzen Sie `=LEFT(A2,5)` oder `=RIGHT(B2,4)` in die Zielzelle und rufen Sie `calculateFormula()` auf; Aspose.Cells wertet die Formel aus und schreibt den extrahierten Text zurück ins Arbeitsblatt.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -193,7 +182,6 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 Zelle **B2** zeigt jetzt „Excel“, und **C2** zeigt „Rocks!“.
 
@@ -201,8 +189,6 @@ Zelle **B2** zeigt jetzt „Excel“, und **C2** zeigt „Rocks!“.
 
 `LEN` gibt die Länge einer Textzeichenkette zurück. Die direkte Antwort: Weisen Sie `=LEN(A3)` einer Zelle zu, berechnen Sie die Arbeitsmappe und lesen Sie das numerische Ergebnis; Aspose.Cells liefert die Zeichenanzahl als Double‑Wert. Das ist nützlich, um Eingabelängen zu validieren oder Daten vor dem Export zu trimmen.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -218,7 +204,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 Zelle **B3** enthält **5**, weil „Excel“ fünf Zeichen hat.
 
@@ -227,11 +212,8 @@ Zelle **B3** enthält **5**, weil „Excel“ fünf Zeichen hat.
 `UPPER` wandelt Text in Großbuchstaben um, während `LOWER` ihn in Kleinbuchstaben konvertiert. Die direkte Antwort: Verwenden Sie `=UPPER(A4)` oder `=LOWER(B4)` in den gewünschten Zellen, berechnen Sie, und der transformierte Text erscheint sofort. Das hilft, Daten für fall‑unabhängige Vergleiche zu standardisieren.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 Zelle **B4** wird zu „JAVA PROGRAMMING“, und **C4** wird zu „java programming“.
@@ -241,11 +223,8 @@ Zelle **B4** wird zu „JAVA PROGRAMMING“, und **C4** wird zu „java programm
 `FIND` gibt die Position eines Teilstrings zurück, und `REPLACE` ersetzt einen Teil einer Zeichenkette. Die direkte Antwort: Setzen Sie `=FIND("for", A5)` und `=REPLACE(A5,1,3,"Search")`, dann berechnen Sie; die erste Zelle zeigt den Startindex, die zweite den modifizierten String.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 Zelle **B5** enthält **9**, und **C5** enthält „Search with me“.

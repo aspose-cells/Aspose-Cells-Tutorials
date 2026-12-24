@@ -29,7 +29,7 @@ Bunların hepsini anladınız mı? Harika! Hadi eğlenceli kısma geçelim: kodl
 ## Adım 1: Aspose.Cells NuGet Paketini Ekleyin
 Aspose.Cells kütüphanesini dahil etmek için, onu NuGet aracılığıyla projenize kolayca çekebilirsiniz. Bunu Paket Yöneticisi Konsolu aracılığıyla veya NuGet Paket Yöneticisi'nde arayarak yapabilirsiniz.
 - NuGet Paket Yöneticisi Konsolunu Kullanma: 
-  ```bash
+```bash
   Install-Package Aspose.Cells
 ```
 - Using Visual Studio: 

@@ -85,7 +85,7 @@ Workbook workbook = new Workbook();
 1. **クラスを定義する**
 
    作成する `Individual` そして `Wife` ネストされたオブジェクトを表すクラス。
-   ```csharp
+```csharp
 クラスIndividual {
     パブリック文字列 Name { get; set; }
     パブリック int 年齢 { 取得; 設定; }
@@ -108,7 +108,7 @@ Workbook workbook = new Workbook();
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **コレクションの準備**
    これらのオブジェクトをコレクションに保存して、データ ソースとして使用します。
-   ```csharp
+```csharp
 リスト<Individual> list = 新しいリスト<Individual>（）;
 リストに追加します(p1);
 リストに追加します(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **プロセスマーカー**
    テンプレートで定義されたすべてのマーカーを処理して、データを反映します。
-   ```csharp
+```csharp
 デザイナー.Process(false);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

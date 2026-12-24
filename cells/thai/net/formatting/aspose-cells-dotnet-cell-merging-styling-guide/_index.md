@@ -52,12 +52,12 @@ Aspose.Cells สำหรับ .NET สามารถใช้งานได�
 
 ### คำแนะนำในการติดตั้ง
 - **.NET CLI**-
-  ```bash
+```bash
 dotnet เพิ่มแพ็กเกจ Aspose.Cells
 ```
 
 - **Package Manager Console**:
-  ```powershell
+```powershell
 PM> Install-Package Aspose.Cells
 ```
 

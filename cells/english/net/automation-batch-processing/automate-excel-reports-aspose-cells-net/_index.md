@@ -90,7 +90,7 @@ Here, you'll create custom classes to hold your data and populate them with valu
 1. **Define Classes**
 
    Create `Individual` and `Wife` classes to represent nested objects.
-   ```csharp
+```csharp
 class Individual {
     public string Name { get; set; }
     public int Age { get; set; }
@@ -113,7 +113,7 @@ public class Wife {
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -122,7 +122,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **Prepare Collection**
    Store these objects in a collection to use as the data source.
-   ```csharp
+```csharp
 List<Individual> list = new List<Individual>();
 list.Add(p1);
 list.Add(p2);
@@ -134,19 +134,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **Process Markers**
    Process all defined markers in the template to reflect your data.
-   ```csharp
+```csharp
 designer.Process(false);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

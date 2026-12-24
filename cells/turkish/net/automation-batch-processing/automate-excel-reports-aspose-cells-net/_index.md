@@ -85,7 +85,7 @@ Burada, verilerinizi tutacak ve bunları değerlerle dolduracak özel sınıflar
 1. **Sınıfları Tanımla**
 
    Yaratmak `Individual` Ve `Wife` iç içe geçmiş nesneleri temsil eden sınıflar.
-   ```csharp
+```csharp
 sınıf Bireysel {
     genel dize Adı { al; ayarla; }
     genel int Yaş { al; ayarla; }
@@ -108,7 +108,7 @@ genel sınıf Eş {
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **Koleksiyonu Hazırla**
    Bu nesneleri veri kaynağı olarak kullanmak üzere bir koleksiyonda saklayın.
-   ```csharp
+```csharp
 Liste<Individual> liste = yeni Liste<Individual>();
 liste.Ekle(p1);
 liste.Ekle(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **Proses İşaretleyicileri**
    Şablonda tanımlanan tüm işaretçileri verilerinizi yansıtacak şekilde işleyin.
-   ```csharp
+```csharp
 tasarımcı.İşlem(false);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

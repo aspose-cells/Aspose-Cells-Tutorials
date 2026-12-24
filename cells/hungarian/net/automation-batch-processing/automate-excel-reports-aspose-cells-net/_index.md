@@ -85,7 +85,7 @@ Itt egyéni osztályokat hozhatsz létre az adataid tárolására és értékekk
 1. **Osztályok definiálása**
 
    Teremt `Individual` és `Wife` osztályok a beágyazott objektumok ábrázolására.
-   ```csharp
+```csharp
 osztály Egyéni {
     nyilvános karakterlánc Név { get; set; }
     public int Kor { get; set; }
@@ -108,7 +108,7 @@ nyilvános osztályú feleség {
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **Gyűjtemény előkészítése**
    Tárolja ezeket az objektumokat egy gyűjteményben, hogy adatforrásként használhassa azokat.
-   ```csharp
+```csharp
 Lista<Individual> lista = új lista<Individual>();
 lista.Add(p1);
 lista.Add(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **Folyamatjelzők**
    Dolgozza fel a sablonban definiált összes jelölőt az adatainak tükrözése érdekében.
-   ```csharp
+```csharp
 tervező.Folyamat(hamis);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

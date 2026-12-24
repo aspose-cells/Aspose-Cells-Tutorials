@@ -111,8 +111,6 @@ Aspose.Cells は **50 以上の組み込みテキスト関数** をサポート�
 `Cell` はワークシート内の個々のセルを表します。  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -128,13 +126,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### 手順 2: CONCATENATE 数式を設定する
 `Cell.setFormula` メソッドは、Excel の数式文字列をセルに格納します。  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -150,13 +145,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### 手順 3: 計算して結果を読み取る
 `Workbook.calculateFormula()` はワークブック内のすべての数式を評価し、その後結合された値を読み取ることができます。  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -168,7 +160,6 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 これらの手順の後、セル **C1** には結合されたテキストが入ります。例として “Hello, World!” です。
 
@@ -176,8 +167,6 @@ workbook.calculateFormula();
 
 `LEFT` と `RIGHT` 関数は、文字列の先頭または末尾から指定された文字数を返します。直接的な手順は、対象セルに `=LEFT(A2,5)` または `=RIGHT(B2,4)` を設定し、`calculateFormula()` を呼び出すことです。Aspose.Cells が数式を評価し、抽出されたテキストをワークシートに書き戻します。
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -193,7 +182,6 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 セル **B2** には “Excel” が表示され、**C2** には “Rocks!” が表示されます。
 
@@ -201,8 +189,6 @@ workbook.calculateFormula();
 
 `LEN` はテキスト文字列の長さを返します。直接的な手順は、セルに `=LEN(A3)` を割り当て、ワークブックを計算し、数値結果を読み取ることです。Aspose.Cells は文字数を double 値として返します。これは入力長さの検証やエクスポート前のデータトリミングに便利です。
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -218,7 +204,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 セル **B3** には **5** が入ります。なぜなら “Excel” は 5 文字だからです。
 
@@ -227,11 +212,8 @@ workbook.calculateFormula();
 `UPPER` はテキストを大文字に変換し、`LOWER` は小文字に変換します。直接的な手順は、目的のセルに `=UPPER(A4)` または `=LOWER(B4)` を使用し、計算することです。変換されたテキストが即座に表示されます。これにより、ケースインセンシティブな比較のためにデータを標準化できます。
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 セル **B4** は “JAVA PROGRAMMING” になり、**C4** は “java programming” になります。
@@ -241,11 +223,8 @@ cell.setFormula("=CONCATENATE(A1, B1)");
 `FIND` は部分文字列の位置を返し、`REPLACE` は文字列の一部を置換します。直接的な手順は、`=FIND("for", A5)` と `=REPLACE(A5,1,3,"Search")` を設定し、計算することです。最初のセルは開始インデックスを示し、2 番目のセルは変更後の文字列を示します。
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 セル **B5** には **9** が入り、**C5** には “Search with me” が入ります。

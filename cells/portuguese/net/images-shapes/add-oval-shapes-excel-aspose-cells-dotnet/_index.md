@@ -34,11 +34,11 @@ Antes de começar a adicionar ovais às suas planilhas, certifique-se de ter o s
 - **Aspose.Cells para .NET**: Uma biblioteca poderosa que permite ampla manipulação de arquivos do Excel.
   - Para instalação, use:
     - **.NET CLI**:
-      ```bash
+```bash
 dotnet adicionar pacote Aspose.Cells
 ```
     - **Package Manager**:
-      ```powershell
+```powershell
 PM> NuGet\Install-Package Aspose.Cells
 ```
 - **Ambiente de Desenvolvimento**: Certifique-se de ter um ambiente de desenvolvimento .NET adequado configurado, como o Visual Studio ou o VS Code com o .NET SDK.
@@ -58,7 +58,7 @@ Configurar o Aspose.Cells é simples. Siga estes passos para começar:
 3. **Inicialização**:
    Uma vez instalado e licenciado, você pode inicializar o Aspose.Cells em seu aplicativo:
    
-   ```csharp
+```csharp
 usando Aspose.Cells;
 ```
 

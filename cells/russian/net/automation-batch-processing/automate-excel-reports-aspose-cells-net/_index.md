@@ -85,7 +85,7 @@ Workbook workbook = new Workbook();
 1. **Определить классы**
 
    Создавать `Individual` и `Wife` классы для представления вложенных объектов.
-   ```csharp
+```csharp
 класс Индивидуальный {
     Имя публичной строки { получить; установить; }
     public int Возраст { получить; установить; }
@@ -108,7 +108,7 @@ Workbook workbook = new Workbook();
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **Подготовить коллекцию**
    Сохраните эти объекты в коллекции для использования в качестве источника данных.
-   ```csharp
+```csharp
 Список<Individual> список = новый список<Individual>();
 список.Добавить(p1);
 список.Добавить(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **Маркеры процесса**
    Обработайте все определенные маркеры в шаблоне для отражения ваших данных.
-   ```csharp
+```csharp
 дизайнер.Процесс(ложь);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

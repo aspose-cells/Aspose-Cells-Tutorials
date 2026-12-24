@@ -149,7 +149,7 @@ Aspose.Cells هو منتج تجاري، لكن يمكنك البدء بتجرب�
 
     License license = new License();
     license.setLicense("path_to_license_file");
-    ```
+```
 
 الآن بعد أن أصبحت المكتبة جاهزة، لنقم بتخصيص المخطط.
 

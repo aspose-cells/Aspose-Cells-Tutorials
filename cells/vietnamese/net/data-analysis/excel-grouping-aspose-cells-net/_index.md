@@ -28,7 +28,7 @@ Tối ưu hóa tổ chức dữ liệu Excel của bạn với .NET bằng cách
 
 Hãy đảm bảo bạn có những điều sau trước khi bắt đầu:
 - **Aspose.Cells cho .NET**: Cài đặt thông qua NuGet hoặc .NET CLI.
-  ```bash
+```bash
 dotnet thêm gói Aspose.Cells
 ```
   

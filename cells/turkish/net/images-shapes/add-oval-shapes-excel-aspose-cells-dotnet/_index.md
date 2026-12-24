@@ -34,11 +34,11 @@ Kodlamaya başlamadan önce ön koşullara bir göz atalım!
 - **.NET için Aspose.Cells**:Excel dosyalarını kapsamlı bir şekilde düzenlemenize olanak tanıyan güçlü bir kütüphane.
   - Kurulum için şunlardan birini kullanın:
     - **.NET Komut Satırı Arayüzü**:
-      ```bash
+```bash
 dotnet Aspose.Cells paketini ekle
 ```
     - **Package Manager**:
-      ```powershell
+```powershell
 PM> NuGet\Install-Package Aspose.Cells
 ```
 - **Geliştirme Ortamı**: .NET SDK ile Visual Studio veya VS Code gibi uygun bir .NET geliştirme ortamının kurulu olduğundan emin olun.
@@ -58,7 +58,7 @@ Aspose.Cells'i kurmak basittir. Başlamak için şu adımları izleyin:
 3. **Başlatma**:
    Kurulum ve lisanslama tamamlandıktan sonra Aspose.Cells'i uygulamanızda başlatabilirsiniz:
    
-   ```csharp
+```csharp
 Aspose.Cells'i kullanarak;
 ```
 

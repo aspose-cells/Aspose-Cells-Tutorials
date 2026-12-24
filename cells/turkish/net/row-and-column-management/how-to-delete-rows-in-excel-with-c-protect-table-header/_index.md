@@ -232,6 +232,7 @@ class ExcelRowDeletion
         DataTable data = table.ExportDataTable(exportOpts);
 
         Console.WriteLine("Remaining rows after deletion:");
+```
 
 
 ## Sonraki Öğrenmeniz Gerekenler?

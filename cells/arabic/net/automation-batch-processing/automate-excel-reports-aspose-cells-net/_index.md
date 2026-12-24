@@ -85,7 +85,7 @@ Workbook workbook = new Workbook();
 1. **تعريف الفئات**
 
    يخلق `Individual` و `Wife` الفئات لتمثيل الكائنات المتداخلة.
-   ```csharp
+```csharp
 فئة فردية {
     سلسلة عامة الاسم { get; set; }
     عام int العمر { الحصول على؛ تعيين؛ }
@@ -108,7 +108,7 @@ Workbook workbook = new Workbook();
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **تحضير المجموعة**
    قم بتخزين هذه الكائنات في مجموعة لاستخدامها كمصدر للبيانات.
-   ```csharp
+```csharp
 قائمة<Individual> قائمة = قائمة جديدة<Individual>();
 القائمة.إضافة(p1);
 القائمة.إضافة(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **علامات العملية**
    قم بمعالجة جميع العلامات المحددة في القالب لتعكس بياناتك.
-   ```csharp
+```csharp
 المصمم.العملية(خطأ)؛
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

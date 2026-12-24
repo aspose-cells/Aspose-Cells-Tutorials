@@ -113,8 +113,6 @@ weight: 18
 `Cell` αντιπροσωπεύει ένα μεμονωμένο κελί σε ένα φύλλο εργασίας.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -130,13 +128,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Βήμα 2: ορισμός του τύπου CONCATENATE
 Η μέθοδος `Cell.setFormula` αποθηκεύει τη συμβολοσειρά τύπου Excel στο κελί.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -152,13 +147,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Βήμα 3: υπολογισμός και ανάγνωση του αποτελέσματος
 `Workbook.calculateFormula()` αξιολογεί όλους τους τύπους στο βιβλίο εργασίας, μετά από αυτό μπορείτε να διαβάσετε τη συνενωμένη τιμή.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -170,15 +162,12 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 Μετά από αυτά τα βήματα, το κελί **C1** θα περιέχει το συνδυασμένο κείμενο, για παράδειγμα “Hello, World!”.
 
 ## Πώς να εξάγετε κείμενο με τις λειτουργίες LEFT και RIGHT;
 Οι λειτουργίες `LEFT` και `RIGHT` επιστρέφουν έναν καθορισμένο αριθμό χαρακτήρων από την αρχή ή το τέλος μιας συμβολοσειράς. Η άμεση απάντηση: ορίστε `=LEFT(A2,5)` ή `=RIGHT(B2,4)` στο κελί-στόχο και καλέστε `calculateFormula()`· το Aspose.Cells αξιολογεί τον τύπο και γράφει το εξαγόμενο κείμενο πίσω στο φύλλο εργασίας.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -194,15 +183,12 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 Το κελί **B2** θα εμφανίζει τώρα “Excel”, και το **C2** θα εμφανίζει “Rocks!”.
 
 ## Πώς να μετρήσετε χαρακτήρες με τη λειτουργία LEN;
 `LEN` επιστρέφει το μήκος μιας συμβολοσειράς κειμένου. Η άμεση απάντηση: εκχωρήστε `=LEN(A3)` σε ένα κελί, υπολογίστε το βιβλίο εργασίας και διαβάστε το αριθμητικό αποτέλεσμα· το Aspose.Cells επιστρέφει τον αριθμό χαρακτήρων ως τιμή double. Αυτό είναι χρήσιμο για την επικύρωση του μήκους εισόδου ή την περικοπή δεδομένων πριν την εξαγωγή.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -218,7 +204,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 Το κελί **B3** θα περιέχει **5**, επειδή το “Excel” έχει πέντε χαρακτήρες.
 
@@ -226,11 +211,8 @@ workbook.calculateFormula();
 `UPPER` μετατρέπει το κείμενο σε κεφαλαία, ενώ `LOWER` το μετατρέπει σε πεζά. Η άμεση απάντηση: χρησιμοποιήστε `=UPPER(A4)` ή `=LOWER(B4)` στα επιθυμητά κελιά, υπολογίστε, και το μετασχηματισμένο κείμενο εμφανίζεται αμέσως. Αυτό βοηθά στην τυποποίηση των δεδομένων για συγκρίσεις χωρίς διάκριση πεζών‑κεφαλαίων.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 Το κελί **B4** γίνεται “JAVA PROGRAMMING”, και το **C4** γίνεται “java programming”.
@@ -239,11 +221,8 @@ cell.setFormula("=CONCATENATE(A1, B1)");
 `FIND` επιστρέφει τη θέση ενός υποσυμβολοσειράς, και `REPLACE` αντικαθιστά μέρος μιας συμβολοσειράς. Η άμεση απάντηση: ορίστε `=FIND(\"for\", A5)` και `=REPLACE(A5,1,3,\"Search\")`, στη συνέχεια υπολογίστε· το πρώτο κελί δείχνει το αρχικό δείκτη, το δεύτερο δείχνει τη τροποποιημένη συμβολοσειρά.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 Το κελί **B5** θα περιέχει **9**, και το **C5** θα περιέχει “Search with me”.

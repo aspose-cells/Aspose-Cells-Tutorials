@@ -254,6 +254,7 @@ for (int rowIndex = 0; rowIndex < dataTable.Rows.Count; rowIndex++)
 {
     Style rowStyle = workbook.CreateStyle();
     rowStyle.Font.Color = (rowIndex % 2 == 0
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

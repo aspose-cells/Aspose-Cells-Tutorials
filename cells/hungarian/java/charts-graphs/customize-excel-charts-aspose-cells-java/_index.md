@@ -150,7 +150,7 @@ Az Aspose.Cells használatának megkezdéséhez kövesse ezeket a lépéseket:
 
     License license = new License();
     license.setLicense("path_to_license_file");
-    ```
+```
 
 Most, hogy a könyvtár készen áll, testreszabjuk a diagramot.
 

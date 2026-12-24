@@ -109,8 +109,6 @@ Aspose.Cells поддерживает **более 50 встроенных те�
 `Cell` представляет отдельную ячейку на листе.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -126,13 +124,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Шаг 2: задать формулу CONCATENATE
 Метод `Cell.setFormula` сохраняет строку формулы Excel в ячейке.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -148,13 +143,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Шаг 3: вычислить и прочитать результат
 `Workbook.calculateFormula()` вычисляет все формулы в книге, после чего можно прочитать объединённое значение.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -166,15 +158,12 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 После этих шагов ячейка **C1** будет содержать объединённый текст, например «Hello, World!».
 
 ## Как извлекать текст с помощью функций LEFT и RIGHT?
 Функции `LEFT` и `RIGHT` возвращают указанное количество символов с начала или конца строки. Прямой ответ: задайте `=LEFT(A2,5)` или `=RIGHT(B2,4)` в целевой ячейке и вызовите `calculateFormula()`; Aspose.Cells вычислит формулу и запишет извлечённый текст обратно в лист.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -190,15 +179,12 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 Ячейка **B2** теперь покажет «Excel», а **C2** — «Rocks!».
 
 ## Как подсчитать количество символов с помощью функции LEN?
 `LEN` возвращает длину текстовой строки. Прямой ответ: присвойте `=LEN(A3)` ячейке, вычислите книгу и прочитайте числовой результат; Aspose.Cells вернёт количество символов как значение типа double. Это полезно для проверки длины ввода или обрезки данных перед экспортом.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -214,7 +200,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 Ячейка **B3** будет содержать **5**, потому что в слове «Excel» пять символов.
 
@@ -222,11 +207,8 @@ workbook.calculateFormula();
 `UPPER` переводит текст в верхний регистр, а `LOWER` — в нижний. Прямой ответ: используйте `=UPPER(A4)` или `=LOWER(B4)` в нужных ячейках, вычислите, и преобразованный текст появится мгновенно. Это помогает стандартизировать данные для регистронезависимых сравнений.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 Ячейка **B4** станет «JAVA PROGRAMMING», а **C4** — «java programming».
@@ -235,11 +217,8 @@ cell.setFormula("=CONCATENATE(A1, B1)");
 `FIND` возвращает позицию подстроки, а `REPLACE` заменяет часть строки. Прямой ответ: задайте `=FIND("for", A5)` и `=REPLACE(A5,1,3,"Search")`, затем вычислите; первая ячейка покажет индекс начала, вторая — изменённую строку.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 Ячейка **B5** будет содержать **9**, а **C5** — «Search with me».

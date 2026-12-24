@@ -85,7 +85,7 @@ Aquí, creará clases personalizadas para almacenar sus datos y rellenarlos con 
 1. **Definir clases**
 
    Crear `Individual` y `Wife` clases para representar objetos anidados.
-   ```csharp
+```csharp
 clase Individual {
     cadena pública Nombre { obtener; establecer; }
     público int Edad { obtener; establecer; }
@@ -108,7 +108,7 @@ clase pública Esposa {
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **Preparar la colección**
    Almacene estos objetos en una colección para usarlos como fuente de datos.
-   ```csharp
+```csharp
 Lista<Individual> lista = nueva Lista<Individual>();
 lista.Añadir(p1);
 lista.Añadir(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **Marcadores de proceso**
    Procese todos los marcadores definidos en la plantilla para reflejar sus datos.
-   ```csharp
+```csharp
 diseñador.Proceso(falso);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

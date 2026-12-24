@@ -34,11 +34,11 @@ Antes de comenzar a agregar óvalos a sus hojas de trabajo, asegúrese de tener 
 - **Aspose.Cells para .NET**:Una potente biblioteca que permite una amplia manipulación de archivos de Excel.
   - Para la instalación, utilice:
     - **CLI de .NET**:
-      ```bash
+```bash
 dotnet agrega el paquete Aspose.Cells
 ```
     - **Package Manager**:
-      ```powershell
+```powershell
 PM> NuGet\Install-Package Aspose.Cells
 ```
 - **Entorno de desarrollo**Asegúrese de tener configurado un entorno de desarrollo .NET adecuado, como Visual Studio o VS Code con el SDK .NET.
@@ -58,7 +58,7 @@ Configurar Aspose.Cells es sencillo. Sigue estos pasos para empezar:
 3. **Inicialización**:
    Una vez instalado y licenciado, puede inicializar Aspose.Cells en su aplicación:
    
-   ```csharp
+```csharp
 utilizando Aspose.Cells;
 ```
 

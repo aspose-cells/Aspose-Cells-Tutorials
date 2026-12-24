@@ -108,8 +108,6 @@ weight: 18
 `Cell` تمثل خلية فردية في ورقة العمل.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -125,13 +123,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### الخطوة 2: تعيين صيغة CONCATENATE
 طريقة `Cell.setFormula` تخزن سلسلة صيغة Excel في الخلية.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -147,13 +142,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### الخطوة 3: حساب وقراءة النتيجة
 `Workbook.calculateFormula()` يقيم جميع الصيغ في المصنف، وبعد ذلك يمكنك قراءة القيمة المدمجة.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -165,15 +157,12 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 بعد هذه الخطوات، ستحتوي الخلية **C1** على النص المدمج، على سبيل المثال “Hello, World!”.
 
 ## كيفية استخراج النص باستخدام دالتي LEFT و RIGHT؟
 دالتا `LEFT` و `RIGHT` تعيدان عددًا محددًا من الأحرف من بداية أو نهاية السلسلة. الإجابة المباشرة: عيّن `=LEFT(A2,5)` أو `=RIGHT(B2,4)` في الخلية المستهدفة واستدعِ `calculateFormula()`؛ Aspose.Cells يقيم الصيغة ويكتب النص المستخرج مرة أخرى إلى ورقة العمل.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -189,15 +178,12 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 ستظهر الخلية **B2** الآن “Excel”، وستظهر الخلية **C2** “Rocks!”.
 
 ## كيفية حساب عدد الأحرف باستخدام دالة LEN؟
 `LEN` تُرجع طول سلسلة النص. الإجابة المباشرة: عيّن `=LEN(A3)` إلى خلية، احسب المصنف، واقرأ النتيجة الرقمية؛ Aspose.Cells يُعيد عدد الأحرف كقيمة مزدوجة. هذا مفيد للتحقق من طول الإدخال أو تقليم البيانات قبل التصدير.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -213,7 +199,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 ستحتوي الخلية **B3** على **5**، لأن كلمة “Excel” تتكون من خمسة أحرف.
 
@@ -221,11 +206,8 @@ workbook.calculateFormula();
 `UPPER` يحول النص إلى أحرف كبيرة، بينما `LOWER` يحول النص إلى أحرف صغيرة. الإجابة المباشرة: استخدم `=UPPER(A4)` أو `=LOWER(B4)` في الخلايا المطلوبة، احسب، وستظهر النصوص المحوّلة فورًا. هذا يساعد على توحيد البيانات للمقارنات غير حساسة لحالة الأحرف.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 ستصبح الخلية **B4** “JAVA PROGRAMMING”، وستصبح **C4** “java programming”.
@@ -234,11 +216,8 @@ cell.setFormula("=CONCATENATE(A1, B1)");
 `FIND` تُعيد موضع الجزء الفرعي داخل السلسلة، و`REPLACE` تستبدل جزءًا من السلسلة. الإجابة المباشرة: عيّن `=FIND(\"for\", A5)` و`=REPLACE(A5,1,3,\"Search\")`، ثم احسب؛ الخلية الأولى تُظهر مؤشر البداية، والثانية تُظهر السلسلة المعدلة.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 ستحتوي الخلية **B5** على **9**، وستحتوي **C5** على “Search with me”.

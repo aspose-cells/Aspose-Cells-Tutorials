@@ -150,7 +150,7 @@ Aspose.Cells is a commercial product, but you can begin with a free trial:
 
     License license = new License();
     license.setLicense("path_to_license_file");
-    ```
+```
 
 Теперь, когда библиотека готова, давайте настроим диаграмму.
 

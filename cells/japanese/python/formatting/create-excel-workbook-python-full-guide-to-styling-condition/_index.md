@@ -336,6 +336,7 @@ class ConditionalFormatting:
 
     @staticmethod
     def get_cell_area_by_name(name:
+```
 
 
 ## 次に学ぶべきことは？

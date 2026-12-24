@@ -217,6 +217,7 @@ for r_idx, row in enumerate(matrix, start=1):
         ws.cell(row=r_idx, column=c_idx, value=val)
 
 # 3️⃣ Insert BYROW + Lambda formula
+```
 
 
 ## What Should You Learn Next?

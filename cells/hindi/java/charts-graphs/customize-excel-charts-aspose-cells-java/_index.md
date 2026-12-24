@@ -150,7 +150,7 @@ Aspose.Cells का उपयोग शुरू करने के लिए, 
 
     License license = new License();
     license.setLicense("path_to_license_file");
-    ```
+```
 
 अब लाइब्रेरी तैयार है, चलिए चार्ट को कस्टमाइज़ करते हैं।
 

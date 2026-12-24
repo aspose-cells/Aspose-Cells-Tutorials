@@ -111,8 +111,6 @@ Načtěte sešit, nastavte vzorec `CONCATENATE` a vyhodnoťte výsledek. Přím�
 `Cell` představuje jednotlivou buňku v listu.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -128,13 +126,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Krok 2: nastavit vzorec CONCATENATE
 Metoda `Cell.setFormula` ukládá řetězec vzorce Excelu do buňky.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -150,13 +145,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Krok 3: vypočítat a přečíst výsledek
 `Workbook.calculateFormula()` vyhodnotí všechny vzorce v sešitu, po čemž můžete přečíst sloučenou hodnotu.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -168,7 +160,6 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 Po těchto krocích bude buňka **C1** obsahovat kombinovaný text, například „Hello, World!“.
 
@@ -176,8 +167,6 @@ Po těchto krocích bude buňka **C1** obsahovat kombinovaný text, například 
 
 Funkce `LEFT` a `RIGHT` vrací zadaný počet znaků ze začátku nebo konce řetězce. Přímá odpověď: nastavte `=LEFT(A2,5)` nebo `=RIGHT(B2,4)` v cílové buňce a zavolejte `calculateFormula()`; Aspose.Cells vyhodnotí vzorec a zapíše extrahovaný text zpět do listu.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -193,7 +182,6 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 Buňka **B2** nyní zobrazí „Excel“, a **C2** zobrazí „Rocks!“.
 
@@ -201,8 +189,6 @@ Buňka **B2** nyní zobrazí „Excel“, a **C2** zobrazí „Rocks!“.
 
 `LEN` vrací délku textového řetězce. Přímá odpověď: přiřaďte `=LEN(A3)` do buňky, vypočítejte sešit a přečtěte číselný výsledek; Aspose.Cells vrací počet znaků jako hodnotu typu double. To je užitečné pro ověřování délek vstupu nebo ořezávání dat před exportem.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -218,7 +204,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 Buňka **B3** bude obsahovat **5**, protože „Excel“ má pět znaků.
 
@@ -227,11 +212,8 @@ Buňka **B3** bude obsahovat **5**, protože „Excel“ má pět znaků.
 `UPPER` převádí text na velká písmena, zatímco `LOWER` na malá. Přímá odpověď: použijte `=UPPER(A4)` nebo `=LOWER(B4)` v požadovaných buňkách, vypočítejte a transformovaný text se okamžitě zobrazí. To pomáhá standardizovat data pro porovnání bez ohledu na velikost písmen.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 Buňka **B4** se stane „JAVA PROGRAMMING“ a **C4** se stane „java programming“.
@@ -241,11 +223,8 @@ Buňka **B4** se stane „JAVA PROGRAMMING“ a **C4** se stane „java programm
 `FIND` vrací pozici podřetězce a `REPLACE` nahrazuje část řetězce. Přímá odpověď: nastavte `=FIND("for", A5)` a `=REPLACE(A5,1,3,"Search")`, poté vypočítejte; první buňka zobrazí počáteční index, druhá zobrazí upravený řetězec.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 Buňka **B5** bude obsahovat **9** a **C5** bude obsahovat „Search with me“.

@@ -151,7 +151,7 @@ Um Aspose.Cells zu verwenden, folgen Sie diesen Schritten:
 
     License license = new License();
     license.setLicense("path_to_license_file");
-    ```
+```
 
 Jetzt, da die Bibliothek bereit ist, passen wir das Diagramm an.
 

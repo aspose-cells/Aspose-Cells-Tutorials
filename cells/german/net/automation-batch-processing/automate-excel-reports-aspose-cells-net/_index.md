@@ -85,7 +85,7 @@ Hier erstellen Sie benutzerdefinierte Klassen, um Ihre Daten zu speichern und mi
 1. **Klassen definieren**
 
    Erstellen `Individual` Und `Wife` Klassen zur Darstellung verschachtelter Objekte.
-   ```csharp
+```csharp
 Klasse Individuum {
     öffentliche Zeichenfolge Name { abrufen; festlegen; }
     öffentliche int Alter { erhalten; festlegen; }
@@ -108,7 +108,7 @@ Klasse Individuum {
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **Sammlung vorbereiten**
    Speichern Sie diese Objekte in einer Sammlung, um sie als Datenquelle zu verwenden.
-   ```csharp
+```csharp
 Liste<Individual> Liste = neue Liste<Individual>();
 Liste.Hinzufügen(p1);
 Liste.Hinzufügen(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **Prozessmarkierungen**
    Verarbeiten Sie alle definierten Markierungen in der Vorlage, um Ihre Daten widerzuspiegeln.
-   ```csharp
+```csharp
 Designer.Prozess(falsch);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

@@ -149,7 +149,7 @@ Pro zahájení používání Aspose.Cells postupujte podle následujících krok
 
     License license = new License();
     license.setLicense("path_to_license_file");
-    ```
+```
 
 Nyní, když je knihovna připravena, přizpůsobme graf.
 

@@ -149,7 +149,7 @@ Aspose.Cells เป็นผลิตภัณฑ์เชิงพาณิช�
 
     License license = new License();
     license.setLicense("path_to_license_file");
-    ```
+```
 
 เมื่อไลบรารีพร้อมแล้ว, มาปรับแต่งแผนภูมิกัน  
 

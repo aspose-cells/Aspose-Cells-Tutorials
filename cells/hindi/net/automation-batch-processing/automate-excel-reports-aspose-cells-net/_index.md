@@ -85,7 +85,7 @@ Workbook workbook = new Workbook();
 1. **कक्षाएं परिभाषित करें**
 
    बनाएं `Individual` और `Wife` नेस्टेड ऑब्जेक्ट्स का प्रतिनिधित्व करने के लिए कक्षाएं।
-   ```csharp
+```csharp
 वर्ग व्यक्तिगत {
     सार्वजनिक स्ट्रिंग नाम { get; set; }
     सार्वजनिक int आयु { प्राप्त करें; सेट करें; }
@@ -108,7 +108,7 @@ Workbook workbook = new Workbook();
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **संग्रह तैयार करें**
    डेटा स्रोत के रूप में उपयोग करने के लिए इन ऑब्जेक्ट्स को एक संग्रह में संग्रहीत करें.
-   ```csharp
+```csharp
 सूची<Individual> सूची = नई सूची<Individual>();
 सूची.जोड़ें(p1);
 सूची.जोड़ें(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **प्रक्रिया मार्कर**
    अपने डेटा को प्रतिबिंबित करने के लिए टेम्पलेट में सभी परिभाषित मार्करों को संसाधित करें।
-   ```csharp
+```csharp
 डिज़ाइनर.प्रोसेस(झूठ);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

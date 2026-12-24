@@ -85,7 +85,7 @@ Hier maakt u aangepaste klassen om uw gegevens te bewaren en te vullen met waard
 1. **Klassen definiëren**
 
    Creëren `Individual` En `Wife` klassen om geneste objecten te representeren.
-   ```csharp
+```csharp
 klasse Individueel {
     publieke string Naam { ophalen; instellen; }
     publiek int Leeftijd { ophalen; instellen; }
@@ -108,7 +108,7 @@ openbare klasse Vrouw {
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **Collectie voorbereiden**
    Sla deze objecten op in een verzameling om ze te gebruiken als gegevensbron.
-   ```csharp
+```csharp
 Lijst<Individual> lijst = nieuwe lijst<Individual>();
 lijst.Add(p1);
 lijst.Add(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **Procesmarkers**
    Verwerk alle gedefinieerde markeringen in de sjabloon zodat ze uw gegevens weerspiegelen.
-   ```csharp
+```csharp
 ontwerper.Process(false);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

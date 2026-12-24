@@ -269,6 +269,7 @@ Below is the complete HTML file that you can save as `index.html`. Open it in a 
   </script>
 </body>
 </html
+```
 
 
 ## What Should You Learn Next?

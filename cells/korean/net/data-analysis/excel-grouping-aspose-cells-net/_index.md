@@ -28,7 +28,7 @@ Aspose.Cells for .NET을 사용하여 행 및 열 그룹화를 마스터하고 .
 
 시작하기 전에 다음 사항이 있는지 확인하세요.
 - **.NET용 Aspose.Cells**: NuGet이나 .NET CLI를 통해 설치하세요.
-  ```bash
+```bash
 dotnet 패키지 Aspose.Cells 추가
 ```
   

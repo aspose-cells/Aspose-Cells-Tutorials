@@ -152,7 +152,7 @@ Para começar a usar o Aspose.Cells, siga estas etapas:
 
     License license = new License();
     license.setLicense("path_to_license_file");
-    ```
+```
 
 Agora que a biblioteca está pronta, vamos personalizar o gráfico.
 

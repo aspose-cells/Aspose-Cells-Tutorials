@@ -85,7 +85,7 @@ Tại đây, bạn sẽ tạo các lớp tùy chỉnh để lưu trữ dữ li�
 1. **Định nghĩa các lớp**
 
    Tạo nên `Individual` Và `Wife` các lớp để biểu diễn các đối tượng lồng nhau.
-   ```csharp
+```csharp
 lớp Cá nhân {
     chuỗi công khai Tên { lấy; đặt; }
     công khai int Tuổi { lấy; đặt; }
@@ -108,7 +108,7 @@ lớp công cộng Vợ {
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **Chuẩn bị bộ sưu tập**
    Lưu trữ các đối tượng này trong một bộ sưu tập để sử dụng làm nguồn dữ liệu.
-   ```csharp
+```csharp
 Danh sách<Individual> danh sách = danh sách mới<Individual>();
 list.Add(p1);
 list.Add(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **Dấu hiệu quy trình**
    Xử lý tất cả các điểm đánh dấu đã xác định trong mẫu để phản ánh dữ liệu của bạn.
-   ```csharp
+```csharp
 nhà thiết kế.Quy trình(sai);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

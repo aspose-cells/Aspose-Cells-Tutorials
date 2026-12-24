@@ -110,8 +110,6 @@ Muat sebuah workbook, atur formula `CONCATENATE`, dan evaluasi hasilnya. Jawaban
 `Cell` mewakili sel individu dalam worksheet.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -127,13 +125,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Langkah 2: atur formula CONCATENATE
 Metode `Cell.setFormula` menyimpan string formula Excel di dalam sel.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -149,13 +144,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Langkah 3: hitung dan baca hasil
 `Workbook.calculateFormula()` mengevaluasi semua formula dalam workbook, setelah itu Anda dapat membaca nilai yang telah digabungkan.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -167,15 +159,12 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 Setelah langkah-langkah ini, sel **C1** akan berisi teks yang digabungkan, misalnya “Hello, World!”.
 
 ## Cara mengekstrak teks dengan fungsi LEFT dan RIGHT?
 Fungsi `LEFT` dan `RIGHT` mengembalikan sejumlah karakter tertentu dari awal atau akhir sebuah string. Jawaban langsung: atur `=LEFT(A2,5)` atau `=RIGHT(B2,4)` di sel target dan panggil `calculateFormula()`; Aspose.Cells mengevaluasi formula dan menuliskan teks yang diekstrak kembali ke worksheet.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -191,15 +180,12 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 Sel **B2** sekarang akan menampilkan “Excel”, dan **C2** akan menampilkan “Rocks!”.
 
 ## Cara menghitung karakter dengan fungsi LEN?
 `LEN` mengembalikan panjang sebuah string teks. Jawaban langsung: tetapkan `=LEN(A3)` ke sebuah sel, hitung workbook, dan baca hasil numeriknya; Aspose.Cells mengembalikan jumlah karakter sebagai nilai double. Ini berguna untuk memvalidasi panjang input atau memotong data sebelum diekspor.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -215,7 +201,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 Sel **B3** akan berisi **5**, karena “Excel” memiliki lima karakter.
 
@@ -223,11 +208,8 @@ Sel **B3** akan berisi **5**, karena “Excel” memiliki lima karakter.
 `UPPER` mengubah teks menjadi huruf besar, sementara `LOWER` mengubahnya menjadi huruf kecil. Jawaban langsung: gunakan `=UPPER(A4)` atau `=LOWER(B4)` di sel yang diinginkan, hitung, dan teks yang telah diubah akan muncul secara instan. Ini membantu menstandarisasi data untuk perbandingan yang tidak sensitif huruf.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 Sel **B4** menjadi “JAVA PROGRAMMING”, dan **C4** menjadi “java programming”.
@@ -236,11 +218,8 @@ Sel **B4** menjadi “JAVA PROGRAMMING”, dan **C4** menjadi “java programmin
 `FIND` mengembalikan posisi sebuah substring, dan `REPLACE` menggantikan bagian dari sebuah string. Jawaban langsung: atur `=FIND(\"for\", A5)` dan `=REPLACE(A5,1,3,\"Search\")`, lalu hitung; sel pertama menunjukkan indeks awal, sel kedua menunjukkan string yang dimodifikasi.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 Sel **B5** akan berisi **9**, dan **C5** akan berisi “Search with me”.

@@ -270,6 +270,7 @@ Az alábbiakban a teljes HTML fájl látható, amelyet elmenthetsz `index.html` 
   </script>
 </body>
 </html
+```
 
 
 ## Mit érdemes még megtanulni?

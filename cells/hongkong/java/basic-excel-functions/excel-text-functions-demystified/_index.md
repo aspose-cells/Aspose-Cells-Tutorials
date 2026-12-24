@@ -108,8 +108,6 @@ Aspose.Cells 支援 **超過 50 種內建文字函數**，且可在未安裝 Mic
 `Cell` 代表工作表中的單一儲存格。  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -125,13 +123,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### 步驟 2：設定 CONCATENATE 公式
 `Cell.setFormula` 方法會將 Excel 公式字串儲存於儲存格中。  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -147,13 +142,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### 步驟 3：計算並讀取結果
 `Workbook.calculateFormula()` 會評估活頁簿中所有公式，之後即可讀取串接後的值。  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -165,7 +157,6 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 完成上述步驟後，儲存格 **C1** 會包含合併後的文字，例如「Hello, World!」。
 
@@ -173,8 +164,6 @@ workbook.calculateFormula();
 
 `LEFT` 與 `RIGHT` 函數會分別從字串的開頭或結尾返回指定數量的字元。直接的做法是：在目標儲存格設定 `=LEFT(A2,5)` 或 `=RIGHT(B2,4)`，然後呼叫 `calculateFormula()`；Aspose.Cells 會計算公式並將擷取的文字寫回工作表。  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -190,7 +179,6 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 儲存格 **B2** 現在會顯示「Excel」，而 **C2** 會顯示「Rocks!」。
 
@@ -198,8 +186,6 @@ workbook.calculateFormula();
 
 `LEN` 會回傳文字字串的長度。直接的做法是：將 `=LEN(A3)` 指派給儲存格，計算活頁簿，然後讀取數值結果；Aspose.Cells 會以 double 型別回傳字元數。此功能可用於驗證輸入長度或在匯出前修剪資料。  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -215,7 +201,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 儲存格 **B3** 會包含 **5**，因為「Excel」有五個字元。
 
@@ -224,11 +209,8 @@ workbook.calculateFormula();
 `UPPER` 會將文字轉為大寫，而 `LOWER` 會將文字轉為小寫。直接的做法是：在目標儲存格使用 `=UPPER(A4)` 或 `=LOWER(B4)`，計算後即會立即顯示轉換後的文字。這有助於標準化資料，以便進行不區分大小寫的比對。  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 儲存格 **B4** 變為「JAVA PROGRAMMING」，而 **C4** 變為「java programming」。
@@ -238,11 +220,8 @@ cell.setFormula("=CONCATENATE(A1, B1)");
 `FIND` 會回傳子字串的位置，而 `REPLACE` 會取代字串的一部分。直接的做法是：設定 `=FIND(\"for\", A5)` 與 `=REPLACE(A5,1,3,\"Search\")`，然後計算；第一個儲存格會顯示起始索引，第二個會顯示修改後的字串。  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 儲存格 **B5** 會包含 **9**，而 **C5** 會包含「Search with me」。

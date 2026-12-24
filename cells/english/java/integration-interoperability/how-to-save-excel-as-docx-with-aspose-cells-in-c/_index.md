@@ -246,6 +246,7 @@ Workbook loaded. Worksheets: 1
 Full workbook saved as DOCX: YOUR_DIRECTORY\chart_editable.docx
 Chart image saved: YOUR_DIRECTORY\temp_chart.png
 Chart‑
+```
 
 
 ## What Should You Learn Next?

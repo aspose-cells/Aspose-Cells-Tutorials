@@ -28,7 +28,7 @@ Do końca tego samouczka będziesz wiedzieć, jak:
 
 Przed rozpoczęciem upewnij się, że masz następujące rzeczy:
 - **Aspose.Cells dla .NET**: Zainstaluj za pomocą NuGet lub .NET CLI.
-  ```bash
+```bash
 dotnet dodaj pakiet Aspose.Cells
 ```
   

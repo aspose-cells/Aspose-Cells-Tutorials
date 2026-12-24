@@ -276,6 +276,7 @@ def index():
     <!doctype html>
     <html>
     <head>
+```
 
 
 ## Mit érdemes következőként megtanulni?

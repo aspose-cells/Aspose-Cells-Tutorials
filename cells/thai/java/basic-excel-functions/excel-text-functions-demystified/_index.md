@@ -107,8 +107,6 @@ Aspose.Cells รองรับ **ฟังก์ชันข้อความ�
 `Cell` แทนเซลล์แต่ละเซลล์ใน worksheet  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -124,13 +122,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### ขั้นตอนที่ 2: ตั้งค่าฟอร์มูล่า CONCATENATE
 เมธอด `Cell.setFormula` จะเก็บสตริงสูตร Excel ไว้ในเซลล์  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -146,13 +141,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### ขั้นตอนที่ 3: คำนวณและอ่านผลลัพธ์
 `Workbook.calculateFormula()` จะประเมินสูตรทั้งหมดใน workbook หลังจากนั้นคุณสามารถอ่านค่าที่ต่อกันได้  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -164,15 +156,12 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 หลังจากขั้นตอนเหล่านี้ เซลล์ **C1** จะมีข้อความที่รวมกัน เช่น “Hello, World!”
 
 ## วิธีดึงข้อความด้วยฟังก์ชัน LEFT และ RIGHT
 ฟังก์ชัน `LEFT` และ `RIGHT` จะคืนจำนวนอักขระที่ระบุจากจุดเริ่มต้นหรือจุดสิ้นสุดของสตริง คำตอบโดยตรง: ตั้ง `=LEFT(A2,5)` หรือ `=RIGHT(B2,4)` ในเซลล์เป้าหมายแล้วเรียก `calculateFormula()`; Aspose.Cells จะประเมินสูตรและเขียนข้อความที่ดึงออกกลับไปยัง worksheet  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -188,15 +177,12 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 เซลล์ **B2** จะโชว์ “Excel” และ **C2** จะโชว์ “Rocks!”
 
 ## วิธีนับอักขระด้วยฟังก์ชัน LEN
 `LEN` คืนความยาวของสตริงข้อความ คำตอบโดยตรง: กำหนด `=LEN(A3)` ให้กับเซลล์ คำนวณ workbook แล้วอ่านค่าตัวเลข; Aspose.Cells จะคืนจำนวนอักขระเป็นค่า double ซึ่งมีประโยชน์สำหรับการตรวจสอบความยาวของข้อมูลก่อนส่งออก  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -212,7 +198,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 เซลล์ **B3** จะมีค่า **5** เพราะ “Excel” มีห้าอักขระ
 
@@ -220,11 +205,8 @@ workbook.calculateFormula();
 `UPPER` แปลงข้อความเป็นตัวพิมพ์ใหญ่ ส่วน `LOWER` แปลงเป็นตัวพิมพ์เล็ก คำตอบโดยตรง: ใช้ `=UPPER(A4)` หรือ `=LOWER(B4)` ในเซลล์ที่ต้องการ คำนวณแล้วข้อความที่แปลงแล้วจะปรากฏทันที ช่วยทำให้ข้อมูลเป็นมาตรฐานสำหรับการเปรียบเทียบที่ไม่สนใจตัวพิมพ์  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 เซลล์ **B4** จะกลายเป็น “JAVA PROGRAMMING” และ **C4** จะกลายเป็น “java programming”
@@ -233,11 +215,8 @@ cell.setFormula("=CONCATENATE(A1, B1)");
 `FIND` คืนตำแหน่งของสตริงย่อย และ `REPLACE` แทนที่ส่วนของสตริง คำตอบโดยตรง: ตั้ง `=FIND("for", A5)` และ `=REPLACE(A5,1,3,"Search")` แล้วคำนวณ; เซลล์แรกจะแสดงตำแหน่งเริ่มต้น ส่วนเซลล์ที่สองจะแสดงสตริงที่แก้ไข  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 เซลล์ **B5** จะมีค่า **9** และ **C5** จะมีค่า “Search with me”

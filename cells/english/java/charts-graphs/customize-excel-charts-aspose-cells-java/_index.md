@@ -151,7 +151,7 @@ To begin using Aspose.Cells, follow these steps:
 
     License license = new License();
     license.setLicense("path_to_license_file");
-    ```
+```
 
 Now that the library is ready, let’s customize the chart.
 

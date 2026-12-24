@@ -149,7 +149,7 @@ Aspose.Cells'i kullanmaya başlamak için şu adımları izleyin:
 
     License license = new License();
     license.setLicense("path_to_license_file");
-    ```
+```
 
 Kütüphane hazır olduğuna göre, grafiği özelleştirelim.
 

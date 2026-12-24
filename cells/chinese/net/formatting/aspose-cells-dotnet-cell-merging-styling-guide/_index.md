@@ -52,12 +52,12 @@ Aspose.Cells for .NET 可以免费试用。获取方式如下：
 
 ### 安装说明
 - **.NET CLI**：
-  ```bash
+```bash
 dotnet 添加包 Aspose.Cells
 ```
 
 - **Package Manager Console**:
-  ```powershell
+```powershell
 PM> Install-Package Aspose.Cells
 ```
 

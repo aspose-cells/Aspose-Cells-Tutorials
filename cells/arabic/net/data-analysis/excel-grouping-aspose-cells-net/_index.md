@@ -28,7 +28,7 @@
 
 تأكد من توفر ما يلي قبل البدء:
 - **Aspose.Cells لـ .NET**:قم بتثبيته عبر NuGet أو .NET CLI.
-  ```bash
+```bash
 إضافة حزمة Dotnet Aspose.Cells
 ```
   

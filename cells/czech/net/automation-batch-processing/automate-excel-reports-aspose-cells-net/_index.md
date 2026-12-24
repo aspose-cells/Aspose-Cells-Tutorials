@@ -85,7 +85,7 @@ Zde si vytvoříte vlastní třídy pro uchovávání dat a jejich naplnění ho
 1. **Definovat třídy**
 
    Vytvořit `Individual` a `Wife` třídy pro reprezentaci vnořených objektů.
-   ```csharp
+```csharp
 třída Jednotlivec {
     public string Název { get; set; }
     public int Věk { get; set; }
@@ -108,7 +108,7 @@ veřejná třída Manželka {
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **Příprava sbírky**
    Uložte tyto objekty do kolekce, kterou budete používat jako zdroj dat.
-   ```csharp
+```csharp
 Seznam<Individual> seznam = nový seznam<Individual>();
 seznam.Přidat(p1);
 seznam.Přidat(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **Značky procesu**
    Zpracujte všechny definované značky v šabloně tak, aby odrážely vaše data.
-   ```csharp
+```csharp
 návrhář.Proces(false);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

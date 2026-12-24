@@ -111,8 +111,6 @@ Töltsön be egy munkafüzetet, állítsa be a `CONCATENATE` képletet, és ért
 `Cell` egy egyedi cellát jelöl egy munkalapon.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -128,13 +126,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### 2. lépés: a CONCATENATE képlet beállítása
 A `Cell.setFormula` metódus tárolja az Excel képlet karakterláncát a cellában.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -150,13 +145,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### 3. lépés: számítás és az eredmény kiolvasása
 `Workbook.calculateFormula()` kiértékeli a munkafüzet összes képletét, ezután kiolvashatja az összefűzött értéket.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -168,7 +160,6 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 Ezek után a **C1** cella a kombinált szöveget fogja tartalmazni, például „Hello, World!”.
 
@@ -176,8 +167,6 @@ Ezek után a **C1** cella a kombinált szöveget fogja tartalmazni, például �
 
 A `LEFT` és `RIGHT` függvények egy adott számú karaktert adnak vissza a karakterlánc elejéről vagy végéről. A közvetlen válasz: állítsa be a `=LEFT(A2,5)` vagy `=RIGHT(B2,4)` képletet a célcellában, majd hívja meg a `calculateFormula()` metódust; az Aspose.Cells kiértékeli a képletet és visszaírja a kinyert szöveget a munkalapra.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -193,7 +182,6 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 A **B2** cella most „Excel” értéket mutat, a **C2** pedig „Rocks!” értéket.
 
@@ -201,8 +189,6 @@ A **B2** cella most „Excel” értéket mutat, a **C2** pedig „Rocks!” ér
 
 `LEN` visszaadja egy szövegkarakterlánc hosszát. A közvetlen válasz: rendelje hozzá a `=LEN(A3)` képletet egy cellához, számolja ki a munkafüzetet, és olvassa ki a numerikus eredményt; az Aspose.Cells a karakterek számát double értékként adja vissza. Ez hasznos a bemeneti hossz ellenőrzéséhez vagy az adatok exportálás előtti levágásához.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -218,7 +204,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 A **B3** cella **5**-öt tartalmaz, mivel az „Excel” öt karakterből áll.
 
@@ -227,11 +212,8 @@ A **B3** cella **5**-öt tartalmaz, mivel az „Excel” öt karakterből áll.
 `UPPER` nagybetűssé alakítja a szöveget, míg a `LOWER` kisbetűssé. A közvetlen válasz: használja a `=UPPER(A4)` vagy `=LOWER(B4)` képletet a kívánt cellákban, számolja ki, és a módosított szöveg azonnal megjelenik. Ez segít az adatok szabványosításában a kis- és nagybetű érzéketlen összehasonlításokhoz.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 A **B4** cella „JAVA PROGRAMMING” lesz, a **C4** pedig „java programming”.
@@ -240,8 +222,6 @@ A **B4** cella „JAVA PROGRAMMING” lesz, a **C4** pedig „java programming�
 
 `FIND` visszaadja egy részkarakterlánc pozícióját, a `REPLACE` pedig egy részletet cserél ki a karakterláncban. A közvetlen válasz: állítsa be a `=FIND(\"for\", A5)` és `=REPLACE(A5,1,3,\"Search\")` képleteket, majd számolja ki; az első cella a kezdő indexet mutatja, a második a módosított karakterláncot.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -256,7 +236,6 @@ cell = worksheet.getCells().get("C4");
 cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
-```
 ```
 
 A **B5** cella **9**-et tartalmaz, a **C5** pedig a „Search with me” szöveget.

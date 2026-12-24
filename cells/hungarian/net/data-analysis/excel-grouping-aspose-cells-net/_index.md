@@ -28,7 +28,7 @@ A bemutató végére tudni fogod, hogyan:
 
 Kezdés előtt győződjön meg arról, hogy a következőkkel rendelkezik:
 - **Aspose.Cells .NET-hez**Telepítse NuGet vagy .NET CLI segítségével.
-  ```bash
+```bash
 dotnet csomag hozzáadása Aspose.Cells
 ```
   

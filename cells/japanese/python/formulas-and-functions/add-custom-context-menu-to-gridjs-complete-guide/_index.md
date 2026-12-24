@@ -275,6 +275,7 @@ def index():
     <!doctype html>
     <html>
     <head>
+```
 
 
 ## 次に学ぶべきこと

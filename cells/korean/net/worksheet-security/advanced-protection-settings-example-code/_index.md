@@ -29,7 +29,7 @@
 ## 1단계: Aspose.Cells NuGet 패키지 추가
 Aspose.Cells 라이브러리를 포함하려면 NuGet을 통해 프로젝트에 쉽게 가져올 수 있습니다. 패키지 관리자 콘솔을 사용하거나 NuGet 패키지 관리자에서 Aspose.Cells 라이브러리를 검색하여 가져올 수 있습니다.
 - NuGet 패키지 관리자 콘솔 사용: 
-  ```bash
+```bash
   Install-Package Aspose.Cells
 ```
 - Using Visual Studio: 

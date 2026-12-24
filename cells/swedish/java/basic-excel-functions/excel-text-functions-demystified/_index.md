@@ -110,8 +110,6 @@ Läs in en arbetsbok, ange `CONCATENATE`‑formeln och utvärdera resultatet. De
 `Cell` representerar en enskild cell i ett arbetsblad.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -127,13 +125,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Steg 2: ange CONCATENATE‑formeln
 `Cell.setFormula`‑metoden lagrar Excel‑formelsträngen i cellen.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -149,13 +144,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Steg 3: beräkna och läs resultatet
 `Workbook.calculateFormula()` utvärderar alla formler i arbetsboken, varefter du kan läsa det sammanfogade värdet.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -167,15 +159,12 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 Efter dessa steg kommer cell **C1** att innehålla den kombinerade texten, till exempel “Hello, World!”.
 
 ## Hur man extraherar text med LEFT- och RIGHT-funktionerna?
 `LEFT`‑ och `RIGHT`‑funktionerna returnerar ett angivet antal tecken från början respektive slutet av en sträng. Det enkla svaret: ange `=LEFT(A2,5)` eller `=RIGHT(B2,4)` i mål‑cellen och anropa `calculateFormula()`; Aspose.Cells utvärderar formeln och skriver den extraherade texten tillbaka till arbetsbladet.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -191,15 +180,12 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 Cell **B2** kommer nu att visa “Excel”, och **C2** kommer att visa “Rocks!”.
 
 ## Hur man räknar tecken med LEN‑funktionen?
 `LEN` returnerar längden på en textsträng. Det enkla svaret: tilldela `=LEN(A3)` till en cell, beräkna arbetsboken och läs det numeriska resultatet; Aspose.Cells returnerar teckenantalet som ett double‑värde. Detta är användbart för att validera inmatningslängder eller trimma data före export.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -215,7 +201,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 Cell **B3** kommer att innehålla **5**, eftersom “Excel” har fem tecken.
 
@@ -223,11 +208,8 @@ Cell **B3** kommer att innehålla **5**, eftersom “Excel” har fem tecken.
 `UPPER` konverterar text till versaler, medan `LOWER` konverterar den till gemener. Det enkla svaret: använd `=UPPER(A4)` eller `=LOWER(B4)` i önskade celler, beräkna, och den omvandlade texten visas omedelbart. Detta hjälper till att standardisera data för skiftläges‑okänsliga jämförelser.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 Cell **B4** blir “JAVA PROGRAMMING”, och **C4** blir “java programming”.
@@ -236,11 +218,8 @@ Cell **B4** blir “JAVA PROGRAMMING”, och **C4** blir “java programming”.
 `FIND` returnerar positionen för en delsträng, och `REPLACE` ersätter en del av en sträng. Det enkla svaret: ange `=FIND(\"for\", A5)` och `=REPLACE(A5,1,3,\"Search\")`, sedan beräkna; den första cellen visar startindexet, den andra visar den modifierade strängen.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 Cell **B5** kommer att innehålla **9**, och **C5** kommer att innehålla “Search with me”.

@@ -47,7 +47,7 @@ dotnet เพิ่มแพ็กเกจ Aspose.Cells
 ```
 
 - **Package Manager**
-  ```shell
+```shell
 PM> NuGet\Install-Package Aspose.Cells
 ```
 

@@ -85,7 +85,7 @@ Här skapar du anpassade klasser för att lagra dina data och fylla dem med vär
 1. **Definiera klasser**
 
    Skapa `Individual` och `Wife` klasser för att representera kapslade objekt.
-   ```csharp
+```csharp
 klass Individ {
     public string Namn { get; set; }
     public int Ålder { hämta; sätt; }
@@ -108,7 +108,7 @@ offentlig klass fru
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **Förbered samling**
    Lagra dessa objekt i en samling som ska användas som datakälla.
-   ```csharp
+```csharp
 Lista<Individual> lista = ny lista<Individual>();
 lista.Lägg till(p1);
 lista.Lägg till(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **Processmarkörer**
    Bearbeta alla definierade markörer i mallen så att de återspeglar dina data.
-   ```csharp
+```csharp
 designer.Process(falsk);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

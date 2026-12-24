@@ -147,7 +147,6 @@ System.out.println(cell.getDateTime()); // → 2021‑04‑01
 Ghi đè chuỗi niên hiệu gốc bằng một ngày ISO‑8601 sạch sẽ đồng thời bảo tồn kiểu dáng ô. `putValue` nhận diện kiểu `LocalDateTime` và chuyển nó thành biểu diễn số serial của Excel. Đặt định dạng số đảm bảo ô hiển thị ngày đúng như bạn mong đợi khi mở trong Excel.
 
 ```java
-```java
 // Step 5: Overwrite A1 with a formatted date string
 java.time.LocalDateTime now = java.time.LocalDateTime.now();
 cell.putValue(now); // Aspose will store it as a proper Excel date
@@ -156,13 +155,11 @@ Style style = cell.getStyle();
 style.setNumber(14); // built‑in "m/d/yyyy" format
 cell.setStyle(style);
 ```
-```
 
 ## Ví dụ hoàn chỉnh
 
 Tất cả các bước trên được kết hợp thành một lớp Java duy nhất mà bạn có thể biên dịch và chạy. Nó tạo một workbook, ghi chuỗi niên hiệu, chuyển đổi và cuối cùng lưu tệp.
 
-```java
 ```java
 import com.aspose.cells.*;
 
@@ -197,7 +194,6 @@ public class JapaneseEraDateDemo {
     }
 }
 ```
-```
 
 Chạy lớp với `java -cp aspose-cells-23.9.jar;. JapaneseEraDateDemo` và mở **output.xlsx**. Ô A1 sẽ hiển thị ngày Gregorian đã chuyển đổi, và console sẽ ghi giá trị “2021‑04‑01”.
 
@@ -205,17 +201,14 @@ Chạy lớp với `java -cp aspose-cells-23.9.jar;. JapaneseEraDateDemo` và m�
 Nếu ô đã lưu một ngày Excel gốc, bạn có thể đọc trực tiếp mà không cần xử lý thêm. Điều này tiết kiệm thời gian vì engine tính toán không cần phải diễn giải lại giá trị. Chỉ cần kiểm tra kiểu ô và lấy ngày.
 
 ```java
-```java
 if (cell.getType() == CellValueType.IS_DATE_TIME) {
     System.out.println("Already a date: " + cell.getDateTime());
 }
-```
 ```
 
 ## Cách xử lý một cột đầy chuỗi niên hiệu?
 Khi nhiều ô chứa chuỗi niên hiệu, lặp qua phạm vi đã sử dụng và áp dụng cùng một logic chuyển đổi cho mỗi ô. Cách tiếp cận batch này giảm tải so với việc xử lý từng ô một. Nhớ bật lịch niên hiệu Nhật Bản trước vòng lặp và tính lại một lần sau khi xử lý.
 
-```java
 ```java
 Range used = worksheet.getCells().getMaxDisplayRange();
 for (int row = 0; row < used.getRowCount(); row++) {
@@ -224,15 +217,12 @@ for (int row = 0; row < used.getRowCount(); row++) {
 }
 workbook.calculateFormula();
 ```
-```
 
 ## Tôi có thể tắt chế độ xử lý niên hiệu Nhật Bản sau không?
 Bạn có thể tắt cờ chuyển đổi niên hiệu sau khi đã hoàn thành xử lý các ô liên quan. Tắt nó sẽ khôi phục hành vi phân tích mặc định cho bất kỳ thao tác nào tiếp theo. Điều này hữu ích nếu bạn cần làm việc với ngày chuẩn sau đó trong cùng một workbook.
 
 ```java
-```java
 settings.setUseJapaneseEraCalendar(false);
-```
 ```
 
 Nhớ tính lại lại một lần nếu bạn thay đổi cài đặt sau khi đã ghi dữ liệu.

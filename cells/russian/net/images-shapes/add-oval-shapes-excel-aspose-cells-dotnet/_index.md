@@ -34,11 +34,11 @@
 - **Aspose.Cells для .NET**: Мощная библиотека, позволяющая выполнять расширенные операции с файлами Excel.
   - Для установки используйте:
     - **.NET CLI**:
-      ```bash
+```bash
 dotnet добавить пакет Aspose.Cells
 ```
     - **Package Manager**:
-      ```powershell
+```powershell
 PM> NuGet\Install-Package Aspose.Cells
 ```
 - **Среда разработки**: Убедитесь, что у вас настроена подходящая среда разработки .NET, например Visual Studio или VS Code с .NET SDK.
@@ -58,7 +58,7 @@ PM> NuGet\Install-Package Aspose.Cells
 3. **Инициализация**:
    После установки и лицензирования вы можете инициализировать Aspose.Cells в своем приложении:
    
-   ```csharp
+```csharp
 с использованием Aspose.Cells;
 ```
 

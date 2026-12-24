@@ -271,6 +271,7 @@ Níže je kompletní HTML soubor, který můžete uložit jako `index.html`. Ote
   </script>
 </body>
 </html
+```
 
 
 ## Co byste se měli naučit dál?

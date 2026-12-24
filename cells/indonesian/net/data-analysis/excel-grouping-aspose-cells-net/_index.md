@@ -28,7 +28,7 @@ Di akhir tutorial ini, Anda akan mengetahui cara:
 
 Pastikan Anda memiliki hal berikut sebelum memulai:
 - **Aspose.Cells .NET-hez**: Instal melalui NuGet atau .NET CLI.
-  ```bash
+```bash
 dotnet csomag hozzáadása Aspose.Cells
 ```
   

@@ -39,11 +39,11 @@ Before you can begin adding ovals to your worksheets, ensure you have the follow
 - **Aspose.Cells for .NET**: A powerful library that allows extensive manipulation of Excel files.
   - For installation, use either:
     - **.NET CLI**:
-      ```bash
+```bash
 dotnet add package Aspose.Cells
 ```
     - **Package Manager**:
-      ```powershell
+```powershell
 PM> NuGet\Install-Package Aspose.Cells
 ```
 - **Development Environment**: Ensure you have a suitable .NET development environment set up, such as Visual Studio or VS Code with the .NET SDK.
@@ -63,7 +63,7 @@ Setting up Aspose.Cells is straightforward. Follow these steps to get started:
 3. **Initialization**:
    Once installed and licensed, you can initialize Aspose.Cells in your application:
    
-   ```csharp
+```csharp
 using Aspose.Cells;
 ```
 

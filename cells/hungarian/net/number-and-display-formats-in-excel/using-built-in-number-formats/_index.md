@@ -88,7 +88,7 @@ Ez a függvény a 20-as számot szúrja be az A2 cellába. Gondolhatja most: „
 style = worksheet.Cells["A2"].GetStyle();
 style.Number = 9;  // Formátum százalékként
 worksheet.Cells["A2"].SetStyle(style);
-    ```
+```
 Setting the `Number` property to 9 applies the built-in percentage format. Now the value in A2 will be displayed as "2000%." (Yes, 20 is treated as 2000% in percentage formatting).
 ## Step 6: Add and Format Currency in Cell "A3"
 Now, let’s add a numeric value in cell A3 and format it as currency. This is a common use case for financial reports.

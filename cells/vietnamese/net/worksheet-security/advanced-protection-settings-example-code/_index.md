@@ -29,7 +29,7 @@ Trước tiên: chúng ta cần thiết lập dự án của mình bằng cách 
 ## Bước 1: Thêm gói NuGet Aspose.Cells
 Để bao gồm thư viện Aspose.Cells, bạn có thể dễ dàng kéo nó vào dự án của mình thông qua NuGet. Bạn có thể thực hiện việc này thông qua Package Manager Console hoặc bằng cách tìm kiếm nó trong NuGet Package Manager.
 - Sử dụng NuGet Package Manager Console: 
-  ```bash
+```bash
   Install-Package Aspose.Cells
 ```
 - Using Visual Studio: 

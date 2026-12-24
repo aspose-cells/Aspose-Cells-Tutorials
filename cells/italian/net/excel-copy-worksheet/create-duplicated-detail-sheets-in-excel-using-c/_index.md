@@ -304,6 +304,7 @@ namespace ExcelDetailSheetsDemo
             var processor = new SmartMarkerProcessor();
             processor.Options.DetailSheetNewName = "Detail_{0}";
             processor.Options.KeepTemplate
+```
 
 
 ## Cosa dovresti imparare dopo?

@@ -28,7 +28,7 @@ Aspose.Cells for .NET を使って行と列のグループ化をマスターす�
 
 開始する前に、次のものを用意してください。
 - **Aspose.Cells .NET 版**NuGet または .NET CLI 経由でインストールします。
-  ```bash
+```bash
 dotnet パッケージ Aspose.Cells を追加する
 ```
   

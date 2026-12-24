@@ -52,12 +52,12 @@ Aspose.Cells를 시작하려면 NuGet 패키지 관리자나 .NET CLI를 통해 
 
 ### 설치 지침
 - **.NET CLI**:
-  ```bash
+```bash
 dotnet 패키지 Aspose.Cells 추가
 ```
 
 - **Package Manager Console**:
-  ```powershell
+```powershell
 PM> Install-Package Aspose.Cells
 ```
 

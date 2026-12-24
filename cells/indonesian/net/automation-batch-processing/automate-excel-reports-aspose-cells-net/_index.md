@@ -85,7 +85,7 @@ Di sini, Anda akan membuat kelas khusus untuk menampung data dan mengisinya deng
 1. **Definisikan Kelas**
 
    Teremt `Individual` és `Wife` kelas untuk merepresentasikan objek bertingkat.
-   ```csharp
+```csharp
 kelas Individu {
     string publik Nama { dapatkan; atur; }
     publik int Usia { dapatkan; atur; }
@@ -108,7 +108,7 @@ kelas publik Istri {
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **Siapkan Koleksi**
    Simpan objek-objek ini dalam koleksi untuk digunakan sebagai sumber data.
-   ```csharp
+```csharp
 Daftar<Individual> daftar = Daftar baru<Individual>();
 daftar.Tambah(p1);
 daftar.Tambah(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **Penanda Proses**
    Memproses semua penanda yang ditentukan dalam templat untuk mencerminkan data Anda.
-   ```csharp
+```csharp
 desainer.Proses(salah);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

@@ -272,6 +272,7 @@ Voici le fichier HTML complet que vous pouvez enregistrer sous le nom `index.htm
   </script>
 </body>
 </html
+```
 
 
 ## Que devriez‑vous apprendre ensuite ?

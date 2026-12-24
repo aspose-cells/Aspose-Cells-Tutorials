@@ -85,7 +85,7 @@ Workbook workbook = new Workbook();
 1. **클래스 정의**
 
    만들다 `Individual` 그리고 `Wife` 중첩된 객체를 표현하는 클래스입니다.
-   ```csharp
+```csharp
 클래스 개인 {
     공개 문자열 이름 { get; set; }
     공개 int Age { get; set; }
@@ -108,7 +108,7 @@ Workbook workbook = new Workbook();
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **컬렉션 준비**
    이러한 객체를 컬렉션에 저장하여 데이터 소스로 사용합니다.
-   ```csharp
+```csharp
 목록<Individual> 리스트 = 새로운 리스트<Individual>();
 목록.추가(p1);
 목록.추가(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **프로세스 마커**
    템플릿에 정의된 모든 마커를 처리하여 데이터를 반영합니다.
-   ```csharp
+```csharp
 디자이너.프로세스(false);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

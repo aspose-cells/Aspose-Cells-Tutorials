@@ -289,6 +289,7 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
     GridJs.updateCell(lastSelectedCell, value)
       .then(() => {
         document.getElementById('editModal').classList
+```
 
 
 ## Что вам стоит изучить дальше?

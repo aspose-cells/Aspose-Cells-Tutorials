@@ -212,6 +212,7 @@ public class CopyPivotTable {
         // Configure newPivot (data source, rows, columns, etc.) here...
 
         Workbook createdFromSheet =
+```
 
 
 ## Was sollten Sie als Nächstes lernen?

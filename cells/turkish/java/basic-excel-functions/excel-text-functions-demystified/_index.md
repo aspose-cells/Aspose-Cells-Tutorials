@@ -110,8 +110,6 @@ Bir çalışma kitabı yükleyin, `CONCATENATE` formülünü ayarlayın ve sonuc
 `Cell` bir çalışma sayfasındaki bireysel hücreyi temsil eder.  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -127,13 +125,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Adım 2: CONCATENATE formülünü ayarlama
 `Cell.setFormula` yöntemi Excel formül dizesini hücrede saklar.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -149,13 +144,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### Adım 3: sonucu hesaplayıp okuyun
 `Workbook.calculateFormula()` çalışma kitabındaki tüm formülleri değerlendirir; ardından birleştirilmiş değeri okuyabilirsiniz.  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -167,7 +159,6 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 Bu adımları izledikten sonra **C1** hücresi birleşik metni içerecek, örneğin “Hello, World!”.
 
@@ -175,8 +166,6 @@ Bu adımları izledikten sonra **C1** hücresi birleşik metni içerecek, örne�
 
 `LEFT` ve `RIGHT` işlevleri bir dizeden başlangıçtan ya da sondan belirli sayıda karakter döndürür. Direkt cevap: hedef hücreye `=LEFT(A2,5)` veya `=RIGHT(B2,4)` yazın ve `calculateFormula()` çağırın; Aspose.Cells formülü değerlendirir ve çıkarılan metni çalışma sayfasına yazar.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -192,7 +181,6 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 **B2** hücresi artık “Excel”, **C2** hücresi ise “Rocks!” gösterecek.
 
@@ -200,8 +188,6 @@ workbook.calculateFormula();
 
 `LEN` bir metin dizesinin uzunluğunu döndürür. Direkt cevap: bir hücreye `=LEN(A3)` atayın, çalışma kitabını hesaplayın ve sayısal sonucu okuyun; Aspose.Cells karakter sayısını double değer olarak döndürür. Bu, giriş uzunluklarını doğrulamak veya dışa aktarmadan önce veriyi kırpmak için faydalıdır.
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -217,7 +203,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 **B3** hücresi **5** değerini içerecek, çünkü “Excel” beş karakterden oluşur.
 
@@ -226,11 +211,8 @@ workbook.calculateFormula();
 `UPPER` metni büyük harfe, `LOWER` ise küçük harfe dönüştürür. Direkt cevap: istenen hücrelerde `=UPPER(A4)` veya `=LOWER(B4)` kullanın, hesaplayın; dönüştürülmüş metin anında görünür. Bu, büyük/küçük harfe duyarsız karşılaştırmalar için veriyi standartlaştırmaya yardımcı olur.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 **B4** “JAVA PROGRAMMING” hâline gelir, **C4** ise “java programming” olarak kalır.
@@ -240,11 +222,8 @@ cell.setFormula("=CONCATENATE(A1, B1)");
 `FIND` bir alt dizeyin konumunu verir, `REPLACE` ise bir dize parçasını değiştirir. Direkt cevap: `=FIND("for", A5)` ve `=REPLACE(A5,1,3,"Search")` atayın, ardından hesaplayın; ilk hücre başlangıç indeksini, ikincisi değiştirilmiş dizeyi gösterir.
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 **B5** hücresi **9** değerini, **C5** hücresi ise “Search with me” metnini içerecek.

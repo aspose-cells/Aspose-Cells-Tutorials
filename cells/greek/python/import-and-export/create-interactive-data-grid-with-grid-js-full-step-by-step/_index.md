@@ -272,6 +272,7 @@ fetch('grid_data.json')
   </script>
 </body>
 </html
+```
 
 
 ## Τι Θα Μάθετε Στη Σειρά;

@@ -108,8 +108,6 @@ Aspose.Cells 支持 **50 多个内置文本函数**，并且可以在未安装 M
 `Cell` 表示工作表中的单个单元格。  
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 // Java code to concatenate text using Aspose.Cells
 Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.getWorksheets().get(0);
@@ -125,13 +123,10 @@ cell.setFormula("=CONCATENATE(A1,B1)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### 步骤 2：设置 CONCATENATE 公式
 `Cell.setFormula` 方法将在单元格中存储 Excel 公式字符串。  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to extract text using Aspose.Cells
 Cell cell = worksheet.getCells().get("A2");
@@ -147,13 +142,10 @@ cell.setFormula("=RIGHT(A2, 5)");
 
 workbook.calculateFormula();
 ```
-```
 
 ### 步骤 3：计算并读取结果
 `Workbook.calculateFormula()` 会计算工作簿中的所有公式，随后您可以读取合并后的值。  
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to count characters using Aspose.Cells
 Cell cell = worksheet.getCells().get("A3");
@@ -165,7 +157,6 @@ cell.setFormula("=LEN(A3)");
 
 workbook.calculateFormula();
 ```
-```
 
 完成上述步骤后，单元格 **C1** 将包含合并后的文本，例如 “Hello, World!”。
 
@@ -173,8 +164,6 @@ workbook.calculateFormula();
 
 `LEFT` 和 `RIGHT` 函数分别返回字符串开头或结尾指定数量的字符。直接答案：在目标单元格中设置 `=LEFT(A2,5)` 或 `=RIGHT(B2,4)` 并调用 `calculateFormula()`；Aspose.Cells 会计算公式并将提取的文本写回工作表。
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to change case using Aspose.Cells
 Cell cell = worksheet.getCells().get("A4");
@@ -190,7 +179,6 @@ cell.setFormula("=LOWER(A4)");
 
 workbook.calculateFormula();
 ```
-```
 
 单元格 **B2** 现在会显示 “Excel”，而 **C2** 会显示 “Rocks!”。
 
@@ -198,8 +186,6 @@ workbook.calculateFormula();
 
 `LEN` 返回文本字符串的长度。直接答案：将 `=LEN(A3)` 赋给单元格，计算工作簿并读取数值结果；Aspose.Cells 将字符数以 double 值返回。这对于验证输入长度或在导出前修剪数据非常有用。
 
-```java
-// placeholder for actual code – will be inserted by the documentation system
 ```java
 // Java code to find and replace using Aspose.Cells
 Cell cell = worksheet.getCells().get("A5");
@@ -215,7 +201,6 @@ cell.setFormula("=REPLACE(A5, B5, 3, \"with\")");
 
 workbook.calculateFormula();
 ```
-```
 
 单元格 **B3** 将包含 **5**，因为 “Excel” 有五个字符。
 
@@ -224,11 +209,8 @@ workbook.calculateFormula();
 `UPPER` 将文本转换为大写，而 `LOWER` 将文本转换为小写。直接答案：在所需单元格中使用 `=UPPER(A4)` 或 `=LOWER(B4)`，计算后转换后的文本会立即显示。这有助于标准化数据，以进行不区分大小写的比较。
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A1");
 cell.setFormula("=CONCATENATE(A1, B1)");
-```
 ```
 
 单元格 **B4** 将变为 “JAVA PROGRAMMING”，而 **C4** 将变为 “java programming”。
@@ -238,11 +220,8 @@ cell.setFormula("=CONCATENATE(A1, B1)");
 `FIND` 返回子字符串的位置，`REPLACE` 替换字符串的一部分。直接答案：设置 `=FIND(\"for\", A5)` 和 `=REPLACE(A5,1,3,\"Search\")`，然后计算；第一个单元格显示起始索引，第二个单元格显示修改后的字符串。
 
 ```java
-// placeholder for actual code – will be inserted by the documentation system
-```java
 Cell cell = worksheet.getCells().get("A2");
 cell.setFormula("=LEFT(A2, 5)");
-```
 ```
 
 单元格 **B5** 将包含 **9**，而 **C5** 将包含 “Search with me”。

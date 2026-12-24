@@ -29,7 +29,7 @@ Tout d'abord, nous devons configurer notre projet en important les packages néc
 ## Étape 1 : ajouter le package NuGet Aspose.Cells
 Pour inclure la bibliothèque Aspose.Cells, vous pouvez facilement l'intégrer à votre projet via NuGet. Vous pouvez le faire via la console du gestionnaire de packages ou en la recherchant dans le gestionnaire de packages NuGet.
 - Utilisation de la console du gestionnaire de packages NuGet : 
-  ```bash
+```bash
   Install-Package Aspose.Cells
 ```
 - Using Visual Studio: 

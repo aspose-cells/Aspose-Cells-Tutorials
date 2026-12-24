@@ -283,6 +283,7 @@ def index():
 
 @app.route("/command/<name>", methods=["POST"])
 def command(name):
+```
 
 
 ## 次に学ぶべきことは？

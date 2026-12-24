@@ -85,7 +85,7 @@ Workbook workbook = new Workbook();
 1. **定義類別**
 
    創造 `Individual` 和 `Wife` 類別來表示嵌套物件。
-   ```csharp
+```csharp
 個人類 {
     公有字串名稱 { 取得；放; }
     公共 int Age { 取得；放; }
@@ -108,7 +108,7 @@ Workbook workbook = new Workbook();
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **準備收集**
    將這些物件儲存在集合中以用作資料來源。
-   ```csharp
+```csharp
 清單<Individual> 列表=新列表<Individual>（）；
 列表.添加（p1）；
 列表.添加（p2）；
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **過程標記**
    處理範本中所有定義的標記以反映您的資料。
-   ```csharp
+```csharp
 設計師.流程（false）；
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

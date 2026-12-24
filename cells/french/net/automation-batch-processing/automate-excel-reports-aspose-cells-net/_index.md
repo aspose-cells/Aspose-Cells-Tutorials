@@ -85,7 +85,7 @@ Ici, vous allez créer des classes personnalisées pour stocker vos données et 
 1. **Définir les classes**
 
    Créer `Individual` et `Wife` classes pour représenter des objets imbriqués.
-   ```csharp
+```csharp
 classe Individuel {
     chaîne publique Nom { get; set; }
     public int Âge { obtenir; définir; }
@@ -108,7 +108,7 @@ classe publique épouse {
 
 2. **Create Instances**
    Populate instances of these classes with data.
-   ```csharp
+```csharp
 Individual p1 = new Individual("Damian", 30);
 p1.Wife = new Wife("Dalya", 28);
 Individual p2 = new Individual("Mack", 31);
@@ -117,7 +117,7 @@ p2.Wife = new Wife("Maaria", 29);
 
 3. **Préparer la collecte**
    Stockez ces objets dans une collection à utiliser comme source de données.
-   ```csharp
+```csharp
 Liste<Individual> liste = nouvelle liste<Individual>();
 liste.Ajouter(p1);
 liste.Ajouter(p2);
@@ -129,19 +129,19 @@ In this section, you'll set up your data source in `WorkbookDesigner` and proces
 ##### Steps
 1. **Set DataSource**
    Link the data collection with the template.
-   ```csharp
+```csharp
 designer.SetDataSource("Individual", list);
 ```
 
 2. **Marqueurs de processus**
    Traitez tous les marqueurs définis dans le modèle pour refléter vos données.
-   ```csharp
+```csharp
 concepteur.Process(false);
 ```
 
 3. **Save Output**
    Save the processed workbook to an output directory.
-   ```csharp
+```csharp
 string outputDir = "YOUR_OUTPUT_DIRECTORY";
 designer.Workbook.Save(outputDir + "output.xlsx");
 ```

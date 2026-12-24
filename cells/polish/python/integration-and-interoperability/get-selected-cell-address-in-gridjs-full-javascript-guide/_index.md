@@ -287,6 +287,7 @@ Poniżej pełny kod, który możesz skopiować‑wkleić do jednego pliku HTML. 
     GridJs.updateCell(lastSelectedCell, value)
       .then(() => {
         document.getElementById('editModal').classList
+```
 
 
 ## Co powinieneś nauczyć się dalej?

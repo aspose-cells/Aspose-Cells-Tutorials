@@ -28,7 +28,7 @@ Na konci tohoto tutoriálu budete vědět, jak:
 
 Před zahájením se ujistěte, že máte následující:
 - **Aspose.Cells pro .NET**Nainstalujte jej pomocí NuGetu nebo .NET CLI.
-  ```bash
+```bash
 dotnet přidat balíček Aspose.Cells
 ```
   
